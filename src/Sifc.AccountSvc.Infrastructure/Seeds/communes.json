@@ -1,0 +1,4062 @@
+﻿[
+    {
+        "codeCommune":  "01130111",
+        "codeArrondissement":  "011301",
+        "name":  "GOREE",
+        "id":  "43523fbc-2456-477c-8f82-1e665d5e5351",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130144",
+        "codeArrondissement":  "011301",
+        "name":  "CAMBERENE",
+        "id":  "425a1ae4-509f-469a-a8dd-76662dc2f82f",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130143",
+        "codeArrondissement":  "011301",
+        "name":  "PARCELLES ASSAINIES",
+        "id":  "6d38209c-8ac4-441e-8df1-5f71fcd6e901",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130133",
+        "codeArrondissement":  "011301",
+        "name":  "YOFF",
+        "id":  "c95d23a1-6987-488b-8d9a-9b87ded93f2a",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "0091ac07-d18d-4de9-8ee9-faee1768684f",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130131",
+        "codeArrondissement":  "011301",
+        "name":  "OUAKAM",
+        "id":  "6281b304-86da-4e96-a9de-6fe492ec3c85",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130141",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND YOFF",
+        "id":  "83acd88e-0e80-4571-b807-caf834141724",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130125",
+        "codeArrondissement":  "011301",
+        "name":  "SICAP LIBERTE",
+        "id":  "9e4dcb86-f0f7-4bd9-849e-06e52403b8b3",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130126",
+        "codeArrondissement":  "011301",
+        "name":  "DIEUPPEUL DERKLE",
+        "id":  "b19fe8c4-ecb1-4dc0-9b3d-e83f6dcd2d9e",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130123",
+        "codeArrondissement":  "011301",
+        "name":  "HLM",
+        "id":  "77241cd0-e0bb-4a36-bb05-e5507725f0dd",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130134",
+        "codeArrondissement":  "011301",
+        "name":  "MERMOZ-SACRE COEUR",
+        "id":  "23403527-38ae-4d13-bddd-e7124ca94734",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130122",
+        "codeArrondissement":  "011301",
+        "name":  "BISCUITERIE",
+        "id":  "a74a7491-c1bb-42e6-a1b3-6f6068feaaf4",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130121",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND DAKAR",
+        "id":  "723ab95e-5eb0-413b-9bfe-da8ad20e7bb4",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130113",
+        "codeArrondissement":  "011301",
+        "name":  "MEDINA",
+        "id":  "b1de9964-a1be-4395-aff3-b5b8be1e5ff6",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130142",
+        "codeArrondissement":  "011301",
+        "name":  "PATTE D\u0027OIE",
+        "id":  "854064ad-8628-4370-9c7e-b9187b674a3f",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130124",
+        "codeArrondissement":  "011301",
+        "name":  "HANN  BEL AIR",
+        "id":  "77f98e5e-875b-47db-8759-75448da950fa",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130115",
+        "codeArrondissement":  "011301",
+        "name":  "FANN POINT E AMITIE",
+        "id":  "97712741-61a8-4804-a8d4-b52e4af741c3",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130114",
+        "codeArrondissement":  "011301",
+        "name":  "GUEULE TAPEE FASS COLOBANE",
+        "id":  "0a2b671b-7200-4db3-bb69-4ee111d628e7",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130112",
+        "codeArrondissement":  "011301",
+        "name":  "PLATEAU",
+        "id":  "ba8d4234-c815-46f4-843a-b7d913129a06",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "14f3ab0f-8a72-4c33-b2f5-74f50751c7a5",
+        "arrondissementId":  "dc1fe200-a088-4906-be4f-c816a7d225a1"
+    },
+    {
+        "codeCommune":  "01130111",
+        "codeArrondissement":  "011301",
+        "name":  "GOREE",
+        "id":  "c72e6d10-6cc7-4990-bde4-2ab4641df3a8",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130144",
+        "codeArrondissement":  "011301",
+        "name":  "CAMBERENE",
+        "id":  "09dd0e4d-824a-4bde-8b05-b6b503b096f1",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130143",
+        "codeArrondissement":  "011301",
+        "name":  "PARCELLES ASSAINIES",
+        "id":  "ee9eb9a2-3028-4f73-afa0-f321d2bd5f16",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130133",
+        "codeArrondissement":  "011301",
+        "name":  "YOFF",
+        "id":  "0fbc2972-c506-4623-9aaa-a6bf8fe57412",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "85a6ca33-4a2e-466e-8226-0208c6aeefef",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130131",
+        "codeArrondissement":  "011301",
+        "name":  "OUAKAM",
+        "id":  "2189fcc6-32d5-4f22-abee-c24d95f74e08",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130141",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND YOFF",
+        "id":  "24e24b23-0525-4a76-8466-9809e0ef44e9",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130125",
+        "codeArrondissement":  "011301",
+        "name":  "SICAP LIBERTE",
+        "id":  "3a778c03-cf24-4127-97b3-70df3492830a",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130126",
+        "codeArrondissement":  "011301",
+        "name":  "DIEUPPEUL DERKLE",
+        "id":  "fde525da-54d7-4f9e-82fa-e1f7a9d54f2d",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130123",
+        "codeArrondissement":  "011301",
+        "name":  "HLM",
+        "id":  "d3a09455-38ce-465d-ad4f-934fd1695d5f",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130134",
+        "codeArrondissement":  "011301",
+        "name":  "MERMOZ-SACRE COEUR",
+        "id":  "647bfe68-d9b6-46ef-8a4f-a95ba6434676",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130122",
+        "codeArrondissement":  "011301",
+        "name":  "BISCUITERIE",
+        "id":  "3d4cdede-2bb3-41e5-9da8-351f318abcad",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130121",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND DAKAR",
+        "id":  "cca70ac1-3fc7-4d36-b46a-f1d67a39789f",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130113",
+        "codeArrondissement":  "011301",
+        "name":  "MEDINA",
+        "id":  "abd03572-73df-4d8e-a840-0ff4e247b082",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130142",
+        "codeArrondissement":  "011301",
+        "name":  "PATTE D\u0027OIE",
+        "id":  "f1903321-e996-4cef-a4ff-80c026bc13ff",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130124",
+        "codeArrondissement":  "011301",
+        "name":  "HANN  BEL AIR",
+        "id":  "630391a8-73c5-4cd6-a7bc-0628bb817fff",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130115",
+        "codeArrondissement":  "011301",
+        "name":  "FANN POINT E AMITIE",
+        "id":  "69c0bb18-e2a4-4990-b604-27545a235683",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130114",
+        "codeArrondissement":  "011301",
+        "name":  "GUEULE TAPEE FASS COLOBANE",
+        "id":  "4e31c799-7a6c-4b28-9f6a-8be54ef790ae",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130112",
+        "codeArrondissement":  "011301",
+        "name":  "PLATEAU",
+        "id":  "9eb992e5-d0eb-43cf-89e5-3bf4c69f14c1",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "b67248dd-168c-4c19-9d53-96926c42ce03",
+        "arrondissementId":  "47df36db-1916-4552-ac1b-135de052cc2a"
+    },
+    {
+        "codeCommune":  "01130111",
+        "codeArrondissement":  "011301",
+        "name":  "GOREE",
+        "id":  "89210dc2-bc57-4f2d-a4c5-841849ec8ee5",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130144",
+        "codeArrondissement":  "011301",
+        "name":  "CAMBERENE",
+        "id":  "691d438b-6ec9-4c22-824d-a06343d92205",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130143",
+        "codeArrondissement":  "011301",
+        "name":  "PARCELLES ASSAINIES",
+        "id":  "5216de55-4402-4597-b7ca-a648c2cbba27",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130133",
+        "codeArrondissement":  "011301",
+        "name":  "YOFF",
+        "id":  "f7c521b6-184c-4f42-85aa-269fba39a78b",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "ff78be1f-efa1-4437-887a-f29de3feb433",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130131",
+        "codeArrondissement":  "011301",
+        "name":  "OUAKAM",
+        "id":  "82db3f7a-5ee5-4366-8817-6852bde891b8",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130141",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND YOFF",
+        "id":  "673935ca-5b8f-439d-bd5f-8d9fdbc5e24e",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130125",
+        "codeArrondissement":  "011301",
+        "name":  "SICAP LIBERTE",
+        "id":  "b967be91-9e77-4cc5-95eb-92bef3953df0",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130126",
+        "codeArrondissement":  "011301",
+        "name":  "DIEUPPEUL DERKLE",
+        "id":  "731469b5-3a35-4734-a6fc-f4197a850f7a",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130123",
+        "codeArrondissement":  "011301",
+        "name":  "HLM",
+        "id":  "c79e73a4-e54c-4a84-a849-02e5629f6492",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130134",
+        "codeArrondissement":  "011301",
+        "name":  "MERMOZ-SACRE COEUR",
+        "id":  "ae226915-2385-4303-b046-8908b5886739",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130122",
+        "codeArrondissement":  "011301",
+        "name":  "BISCUITERIE",
+        "id":  "5731ce37-546c-46c1-9e36-53031bdaf3c7",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130121",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND DAKAR",
+        "id":  "711b2649-611c-43de-bebc-e05ce33c8b8b",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130113",
+        "codeArrondissement":  "011301",
+        "name":  "MEDINA",
+        "id":  "6f1f4e8a-0713-47f0-832a-aa0ae2868825",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130142",
+        "codeArrondissement":  "011301",
+        "name":  "PATTE D\u0027OIE",
+        "id":  "4f3e9584-fd85-41e9-9f4d-143001bdfd61",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130124",
+        "codeArrondissement":  "011301",
+        "name":  "HANN  BEL AIR",
+        "id":  "134f4e6b-c140-4f70-92c8-a01700bb976b",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130115",
+        "codeArrondissement":  "011301",
+        "name":  "FANN POINT E AMITIE",
+        "id":  "d6452152-4b8a-49cf-8b91-04d8fedbda40",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130114",
+        "codeArrondissement":  "011301",
+        "name":  "GUEULE TAPEE FASS COLOBANE",
+        "id":  "552fcf6f-16ce-4454-9bdd-4e02fab12e44",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130112",
+        "codeArrondissement":  "011301",
+        "name":  "PLATEAU",
+        "id":  "d42db306-05ff-4d45-8375-a24d7458b06e",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "2d956e7a-c6a6-46c9-bd2f-344e2bd01b95",
+        "arrondissementId":  "31f6222a-4eea-418e-835d-84e3aa8f9643"
+    },
+    {
+        "codeCommune":  "01130111",
+        "codeArrondissement":  "011301",
+        "name":  "GOREE",
+        "id":  "380c004a-dd9d-46c4-881f-25565cdf003f",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130144",
+        "codeArrondissement":  "011301",
+        "name":  "CAMBERENE",
+        "id":  "12baa231-69d4-4ce9-af67-5fe228e7ab59",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130143",
+        "codeArrondissement":  "011301",
+        "name":  "PARCELLES ASSAINIES",
+        "id":  "09eee26a-4f14-4f9d-8148-9e148050d606",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130133",
+        "codeArrondissement":  "011301",
+        "name":  "YOFF",
+        "id":  "121a0708-9535-4f2b-8442-e1ba72142e5e",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "260c5ef7-fb0d-456f-9190-66116d1fd5b9",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130131",
+        "codeArrondissement":  "011301",
+        "name":  "OUAKAM",
+        "id":  "d3580df9-1786-4f9d-b007-72a49646f360",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130141",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND YOFF",
+        "id":  "c5bf87bd-71ea-4881-b8ee-c5d792ed5167",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130125",
+        "codeArrondissement":  "011301",
+        "name":  "SICAP LIBERTE",
+        "id":  "5e244c23-37b7-483c-b1dc-5e62ff0859ee",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130126",
+        "codeArrondissement":  "011301",
+        "name":  "DIEUPPEUL DERKLE",
+        "id":  "c345f4f8-b2c8-4be4-8062-0aaf98c8b59c",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130123",
+        "codeArrondissement":  "011301",
+        "name":  "HLM",
+        "id":  "e026fed0-05f4-4c9d-8727-0ff8d6358fa6",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130134",
+        "codeArrondissement":  "011301",
+        "name":  "MERMOZ-SACRE COEUR",
+        "id":  "d4d8c8d4-c929-447e-97a9-c0f2b07ad454",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130122",
+        "codeArrondissement":  "011301",
+        "name":  "BISCUITERIE",
+        "id":  "68a806f8-0757-4edd-bd5e-d94f84d0eb3c",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130121",
+        "codeArrondissement":  "011301",
+        "name":  "GRAND DAKAR",
+        "id":  "97040b60-6f9d-44e3-afab-abcf42e2f525",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130113",
+        "codeArrondissement":  "011301",
+        "name":  "MEDINA",
+        "id":  "5fcda35f-8bbf-478a-bed9-9d473c514640",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130142",
+        "codeArrondissement":  "011301",
+        "name":  "PATTE D\u0027OIE",
+        "id":  "2c308000-237f-4736-a9a2-279eb41d6dc2",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130124",
+        "codeArrondissement":  "011301",
+        "name":  "HANN  BEL AIR",
+        "id":  "4a25c6c1-73f9-499a-9aa5-205239bf3e81",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130115",
+        "codeArrondissement":  "011301",
+        "name":  "FANN POINT E AMITIE",
+        "id":  "13390212-8040-4712-aec7-1a7dbe9f5a58",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130114",
+        "codeArrondissement":  "011301",
+        "name":  "GUEULE TAPEE FASS COLOBANE",
+        "id":  "6a1b4f40-708a-4aa5-821f-70b87c3b65ac",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130112",
+        "codeArrondissement":  "011301",
+        "name":  "PLATEAU",
+        "id":  "3437c40f-6f76-4bb3-9a00-9ad6d478b1c6",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01130132",
+        "codeArrondissement":  "011301",
+        "name":  "NGOR",
+        "id":  "8bca8e5f-9f64-4a6d-a629-b5318a54d929",
+        "arrondissementId":  "9ff58d38-0dd2-4602-b939-00a6ea1b8526"
+    },
+    {
+        "codeCommune":  "01430123",
+        "codeArrondissement":  "014301",
+        "name":  "WAKHINANE NIMZATT",
+        "id":  "dbb72446-d837-444a-a967-096550e5b473",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430121",
+        "codeArrondissement":  "014301",
+        "name":  "MEDINA GOUNASS",
+        "id":  "4e1fdef2-0909-47c0-9f91-dffb09c47b8b",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430122",
+        "codeArrondissement":  "014301",
+        "name":  "NDIAREME LIMAMOULAYE",
+        "id":  "b70c9e05-4fe7-4d28-bc8f-ab8216771161",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430112",
+        "codeArrondissement":  "014301",
+        "name":  "SAM NOTAIRE",
+        "id":  "06b024c2-a974-4117-9dc2-fa26334374b2",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430111",
+        "codeArrondissement":  "014301",
+        "name":  "GOLF SUD",
+        "id":  "0c307b54-598b-4e44-aaed-0bb18787c3bf",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430121",
+        "codeArrondissement":  "014301",
+        "name":  "MEDINA GOUNASS",
+        "id":  "eb58da46-d7ac-49f0-a8c3-9dbbe2d4390c",
+        "arrondissementId":  "8095b080-d29d-46ff-9963-62295e9d53f1"
+    },
+    {
+        "codeCommune":  "01430123",
+        "codeArrondissement":  "014301",
+        "name":  "WAKHINANE NIMZATT",
+        "id":  "d6ce8b0e-cfeb-472b-bd50-fce8c412aaf6",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01430121",
+        "codeArrondissement":  "014301",
+        "name":  "MEDINA GOUNASS",
+        "id":  "4931c4b5-a55c-4edb-8ae4-cf75c4316631",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01430122",
+        "codeArrondissement":  "014301",
+        "name":  "NDIAREME LIMAMOULAYE",
+        "id":  "764cace1-19a6-4a34-871b-a31fdbe3f4ed",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01430112",
+        "codeArrondissement":  "014301",
+        "name":  "SAM NOTAIRE",
+        "id":  "618a1096-6bf3-4021-9c9e-41c30191760b",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01430111",
+        "codeArrondissement":  "014301",
+        "name":  "GOLF SUD",
+        "id":  "42e80e62-4151-4c67-9f51-6cd679d1af31",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01430121",
+        "codeArrondissement":  "014301",
+        "name":  "MEDINA GOUNASS",
+        "id":  "6063d60c-8011-4253-8bca-5a0c47fa8698",
+        "arrondissementId":  "a7b98308-f1d4-4344-9f8b-1cfcdb7c567c"
+    },
+    {
+        "codeCommune":  "01230135",
+        "codeArrondissement":  "012301",
+        "name":  "MBAO",
+        "id":  "a6046dac-bc39-4f46-8955-3547de2cf6e9",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230131",
+        "codeArrondissement":  "012301",
+        "name":  "THIAROYE SUR MER",
+        "id":  "c4d69426-1e1d-4eed-8325-eadfae9c200f",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230134",
+        "codeArrondissement":  "012301",
+        "name":  "THIAROYE GARE",
+        "id":  "c8094d5c-8270-4c65-9e16-627279767184",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230125",
+        "codeArrondissement":  "012301",
+        "name":  "DJIDAH THIAROYE KAO",
+        "id":  "edafe755-0a61-467b-a8a7-8f3946609bfd",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230122",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE EST",
+        "id":  "2bc8c757-9d62-4959-a9b5-9855234e6854",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230126",
+        "codeArrondissement":  "012301",
+        "name":  "GUINAW RAIL NORD",
+        "id":  "6e1e39bf-4e9a-4b90-8782-dd8d154187e5",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230127",
+        "codeArrondissement":  "012301",
+        "name":  "GUINAW RAIL SUD",
+        "id":  "1ed325e6-6a08-40cf-bf1c-6ebf58aab01e",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230121",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE OUEST",
+        "id":  "d873c27b-6c03-420f-8069-b70b71cb0ad0",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230133",
+        "codeArrondissement":  "012301",
+        "name":  "DIAMAGUENE SICAP MBAO",
+        "id":  "b7aa023e-8eff-45ea-aef8-b2ab4e192256",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230132",
+        "codeArrondissement":  "012301",
+        "name":  "TIVAOUANE DIACKSAO",
+        "id":  "9c4ccb67-db05-4148-9325-e9b4194c5000",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230123",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE NORD (SUD)",
+        "id":  "e4acdcfe-7554-4893-b29d-0b2f7864acff",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230124",
+        "codeArrondissement":  "012301",
+        "name":  "DALIFORD",
+        "id":  "5114b0e2-25de-4d9a-8e26-499f789a15ca",
+        "arrondissementId":  "bcd2e4f3-d49f-4462-9814-7639c4067f5c"
+    },
+    {
+        "codeCommune":  "01230135",
+        "codeArrondissement":  "012301",
+        "name":  "MBAO",
+        "id":  "f14cc714-5ba8-43a2-922b-d689ed164be5",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230131",
+        "codeArrondissement":  "012301",
+        "name":  "THIAROYE SUR MER",
+        "id":  "28918d0f-cb5d-4475-9410-efdce7a69aa5",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230134",
+        "codeArrondissement":  "012301",
+        "name":  "THIAROYE GARE",
+        "id":  "8ce258e9-41b8-4ef6-a297-95cf1aa8541f",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230125",
+        "codeArrondissement":  "012301",
+        "name":  "DJIDAH THIAROYE KAO",
+        "id":  "473d6eb5-28c1-45da-943a-2d235d852bda",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230122",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE EST",
+        "id":  "ab1a7cae-6b4e-4261-a6ae-2d3a56cbeb07",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230126",
+        "codeArrondissement":  "012301",
+        "name":  "GUINAW RAIL NORD",
+        "id":  "54e5cb7b-cac8-43b1-af40-e1ce3b166164",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230127",
+        "codeArrondissement":  "012301",
+        "name":  "GUINAW RAIL SUD",
+        "id":  "2234575e-8362-49fc-a85d-1c371dccc0ad",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230121",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE OUEST",
+        "id":  "2d5650bc-71db-4ff9-8074-6439d1d820f8",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230133",
+        "codeArrondissement":  "012301",
+        "name":  "DIAMAGUENE SICAP MBAO",
+        "id":  "d91606e2-9a7f-47fc-8a5a-174a1cb57e0a",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230132",
+        "codeArrondissement":  "012301",
+        "name":  "TIVAOUANE DIACKSAO",
+        "id":  "8ccad6fd-84d9-4bf1-bc18-2facbc1defed",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230123",
+        "codeArrondissement":  "012301",
+        "name":  "PIKINE NORD (SUD)",
+        "id":  "fa7aa3ce-048b-4d4f-9d55-e07af29e8a74",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01230124",
+        "codeArrondissement":  "012301",
+        "name":  "DALIFORD",
+        "id":  "4a914fa5-9fb4-4df8-a776-89144a4cc724",
+        "arrondissementId":  "421d673d-3207-4a7a-87db-f4354feb61b5"
+    },
+    {
+        "codeCommune":  "01520101",
+        "codeArrondissement":  "015201",
+        "name":  "YEUMBEUL NORD",
+        "id":  "e68ef86f-b4b6-4584-ad3a-ec1d0a3e0571",
+        "arrondissementId":  "3c7ddcd6-4a47-40d3-b5be-2c5c96ecbaac"
+    },
+    {
+        "codeCommune":  "01520102",
+        "codeArrondissement":  "015201",
+        "name":  "YEUMBEUL SUD",
+        "id":  "2b93d638-22a6-4311-adb1-3c44e52394f1",
+        "arrondissementId":  "3c7ddcd6-4a47-40d3-b5be-2c5c96ecbaac"
+    },
+    {
+        "codeCommune":  "01520301",
+        "codeArrondissement":  "015203",
+        "name":  "DIAXAY PARCELLES",
+        "id":  "ba397875-b5fc-422f-af6d-1d4e8148c042",
+        "arrondissementId":  "ed26178c-f0d9-49b7-8354-a2298c5f881c"
+    },
+    {
+        "codeCommune":  "01520302",
+        "codeArrondissement":  "015203",
+        "name":  "KEUR MASSAR SUD",
+        "id":  "03c73ead-8aeb-4d52-8ead-f64a51942caa",
+        "arrondissementId":  "ed26178c-f0d9-49b7-8354-a2298c5f881c"
+    },
+    {
+        "codeCommune":  "01520202",
+        "codeArrondissement":  "015202",
+        "name":  "MALIKA",
+        "id":  "3d79682f-f339-4fa4-825d-a65c0214c1a7",
+        "arrondissementId":  "c3b9563e-4f63-4eec-b07a-890224c62cd1"
+    },
+    {
+        "codeCommune":  "01520201",
+        "codeArrondissement":  "015202",
+        "name":  "KEUR MASSAR NORD",
+        "id":  "633b0f1c-51bb-4f8b-bb20-4cf36638f87c",
+        "arrondissementId":  "c3b9563e-4f63-4eec-b07a-890224c62cd1"
+    },
+    {
+        "codeCommune":  "01320202",
+        "codeArrondissement":  "013202",
+        "name":  "SANGALKAM",
+        "id":  "f19c7666-eee7-4828-9d4e-6f49d36746e3",
+        "arrondissementId":  "7fbdc74d-763a-4b37-a5f5-cf8abbc69747"
+    },
+    {
+        "codeCommune":  "01320201",
+        "codeArrondissement":  "013202",
+        "name":  "BAMBILOR",
+        "id":  "81ad718c-16f7-45bb-a696-273c60c541e3",
+        "arrondissementId":  "7fbdc74d-763a-4b37-a5f5-cf8abbc69747"
+    },
+    {
+        "codeCommune":  "01320203",
+        "codeArrondissement":  "013202",
+        "name":  "TIVAOUANE PEULH NIAGHA",
+        "id":  "384014f4-21a9-49f5-b626-f2d494a9b27b",
+        "arrondissementId":  "7fbdc74d-763a-4b37-a5f5-cf8abbc69747"
+    },
+    {
+        "codeCommune":  "01320103",
+        "codeArrondissement":  "013201",
+        "name":  "YENE",
+        "id":  "e8c6fabd-48cb-4fb3-9794-14961bc84149",
+        "arrondissementId":  "0f916287-8c97-45bc-a768-08634b513028"
+    },
+    {
+        "codeCommune":  "01320101",
+        "codeArrondissement":  "013201",
+        "name":  "DIAMNIADIO",
+        "id":  "575179de-fc05-4394-a6c5-18eff1248fb9",
+        "arrondissementId":  "0f916287-8c97-45bc-a768-08634b513028"
+    },
+    {
+        "codeCommune":  "01320102",
+        "codeArrondissement":  "013201",
+        "name":  "SEBIKOTANE",
+        "id":  "897ced05-f9d5-42cf-a880-ddce1002ebdc",
+        "arrondissementId":  "0f916287-8c97-45bc-a768-08634b513028"
+    },
+    {
+        "codeCommune":  "01320101",
+        "codeArrondissement":  "013201",
+        "name":  "POLE URBAIN DIAMNIADIO",
+        "id":  "339086db-ac38-4665-a5dd-9ede334f5f31",
+        "arrondissementId":  "0f916287-8c97-45bc-a768-08634b513028"
+    },
+    {
+        "codeCommune":  "01330111",
+        "codeArrondissement":  "013301",
+        "name":  "RUFISQUE EST",
+        "id":  "e4fae98a-0733-4b23-b2ef-6572789741d4",
+        "arrondissementId":  "b5189ae8-9535-4b46-8fae-19881608091a"
+    },
+    {
+        "codeCommune":  "01330113",
+        "codeArrondissement":  "013301",
+        "name":  "RUFISQUE OUEST",
+        "id":  "4a290a56-6e9f-4e70-b2b0-0c432d23b377",
+        "arrondissementId":  "b5189ae8-9535-4b46-8fae-19881608091a"
+    },
+    {
+        "codeCommune":  "01330112",
+        "codeArrondissement":  "013301",
+        "name":  "RUFISQUE NORD (CENTRE)",
+        "id":  "a0c55678-7232-4530-81d8-4c8a64aff60a",
+        "arrondissementId":  "b5189ae8-9535-4b46-8fae-19881608091a"
+    },
+    {
+        "codeCommune":  "02120402",
+        "codeArrondissement":  "021204",
+        "name":  "KAFOUNTINE",
+        "id":  "60bb0ab8-391d-4b3a-9bac-ef80722e0859",
+        "arrondissementId":  "1cabbd47-6d1f-477a-a0e4-eb9315171730"
+    },
+    {
+        "codeCommune":  "02120404",
+        "codeArrondissement":  "021204",
+        "name":  "DIOULOULOU",
+        "id":  "ead1a12d-6ac5-4ebc-8bc8-df6ff54e6b8e",
+        "arrondissementId":  "1cabbd47-6d1f-477a-a0e4-eb9315171730"
+    },
+    {
+        "codeCommune":  "02120403",
+        "codeArrondissement":  "021204",
+        "name":  "KATABA I",
+        "id":  "9730e0e8-ec17-4b12-88ef-f2e0e67ee00a",
+        "arrondissementId":  "1cabbd47-6d1f-477a-a0e4-eb9315171730"
+    },
+    {
+        "codeCommune":  "02120401",
+        "codeArrondissement":  "021204",
+        "name":  "DJINAKY",
+        "id":  "d7b0a4c5-5b00-414f-937f-ecd4e45d40b9",
+        "arrondissementId":  "1cabbd47-6d1f-477a-a0e4-eb9315171730"
+    },
+    {
+        "codeCommune":  "02120102",
+        "codeArrondissement":  "021201",
+        "name":  "OULAMPANE",
+        "id":  "99ab26bb-4aa9-4887-b646-d460e9937a53",
+        "arrondissementId":  "667b124d-1e70-478a-bdc9-cc7598eab64f"
+    },
+    {
+        "codeCommune":  "02120101",
+        "codeArrondissement":  "021201",
+        "name":  "DJIBIDIONE",
+        "id":  "f029cb84-2674-43e2-9bf6-eae5e65060ea",
+        "arrondissementId":  "667b124d-1e70-478a-bdc9-cc7598eab64f"
+    },
+    {
+        "codeCommune":  "02120103",
+        "codeArrondissement":  "021201",
+        "name":  "SINDIAN",
+        "id":  "a9f901ad-9ea5-4cdf-827a-63feb8717aaf",
+        "arrondissementId":  "667b124d-1e70-478a-bdc9-cc7598eab64f"
+    },
+    {
+        "codeCommune":  "02120104",
+        "codeArrondissement":  "021201",
+        "name":  "SUELLE",
+        "id":  "d54a4f14-78e6-434f-9591-3f12738caf82",
+        "arrondissementId":  "667b124d-1e70-478a-bdc9-cc7598eab64f"
+    },
+    {
+        "codeCommune":  "02120204",
+        "codeArrondissement":  "021202",
+        "name":  "MANGAGOULACK",
+        "id":  "0f231483-ee8d-4664-9047-cffbf92f57a6",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120205",
+        "codeArrondissement":  "021202",
+        "name":  "MLOMP",
+        "id":  "9dbe6094-6b30-4973-9932-d7420099fbcd",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120203",
+        "codeArrondissement":  "021202",
+        "name":  "KARTIACK",
+        "id":  "3a57674d-9995-4b3d-bf77-3090c049e4be",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120202",
+        "codeArrondissement":  "021202",
+        "name":  "DIEGOUNE",
+        "id":  "84d86783-f564-487a-87dd-553a0cb6e515",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120205",
+        "codeArrondissement":  "021202",
+        "name":  "MLOMP",
+        "id":  "224f79d3-d133-4d68-aeeb-9298c84b55c5",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120201",
+        "codeArrondissement":  "021202",
+        "name":  "BALINGORE",
+        "id":  "ad99701d-260f-4bc4-9dcf-cf0b8ecda55c",
+        "arrondissementId":  "28344c71-2075-4ec0-96e0-f230eb5a1466"
+    },
+    {
+        "codeCommune":  "02120303",
+        "codeArrondissement":  "021203",
+        "name":  "OUONCK",
+        "id":  "621e5275-ce62-440b-afdc-99cbecf28d1a",
+        "arrondissementId":  "ffbb8f33-922a-435c-b93a-a493352ade3d"
+    },
+    {
+        "codeCommune":  "02120301",
+        "codeArrondissement":  "021203",
+        "name":  "COUBALAN",
+        "id":  "d577898f-6855-44a8-a3a0-3ce074a70ec4",
+        "arrondissementId":  "ffbb8f33-922a-435c-b93a-a493352ade3d"
+    },
+    {
+        "codeCommune":  "02120302",
+        "codeArrondissement":  "021203",
+        "name":  "NIAMONE",
+        "id":  "9ac2ab7d-78f4-4d8e-bbc5-f312c43e364e",
+        "arrondissementId":  "ffbb8f33-922a-435c-b93a-a493352ade3d"
+    },
+    {
+        "codeCommune":  "02120304",
+        "codeArrondissement":  "021203",
+        "name":  "TENGHORY",
+        "id":  "e5ecc7f0-31d7-4388-bbea-4f69ed7640d3",
+        "arrondissementId":  "ffbb8f33-922a-435c-b93a-a493352ade3d"
+    },
+    {
+        "codeCommune":  "02220101",
+        "codeArrondissement":  "022201",
+        "name":  "DJEMBERING",
+        "id":  "d17f0f71-8c2a-4ccb-830d-72058539cb12",
+        "arrondissementId":  "1da9dfbf-d68b-49d1-a3f3-c52b1da9c995"
+    },
+    {
+        "codeCommune":  "02220102",
+        "codeArrondissement":  "022201",
+        "name":  "SANTHIABA MANJACQUE",
+        "id":  "39e06e06-08c3-4392-b39d-9bd797fe49a3",
+        "arrondissementId":  "1da9dfbf-d68b-49d1-a3f3-c52b1da9c995"
+    },
+    {
+        "codeCommune":  "02220202",
+        "codeArrondissement":  "022202",
+        "name":  "OUKOUT",
+        "id":  "412a689d-0b5c-4158-a648-8f7c33eb023b",
+        "arrondissementId":  "8f9a3baa-fabd-4550-b728-064e53423019"
+    },
+    {
+        "codeCommune":  "02320101",
+        "codeArrondissement":  "023201",
+        "name":  "ADEANE",
+        "id":  "d50ebefb-cdff-4a2b-b4ab-7f4af06aaa46",
+        "arrondissementId":  "d5c9ec92-9e55-41fe-989a-52d45b96ba47"
+    },
+    {
+        "codeCommune":  "02320103",
+        "codeArrondissement":  "023201",
+        "name":  "NIAGUIS",
+        "id":  "46962a06-9145-4d2e-a373-60dc82b9d5ed",
+        "arrondissementId":  "d5c9ec92-9e55-41fe-989a-52d45b96ba47"
+    },
+    {
+        "codeCommune":  "02320102",
+        "codeArrondissement":  "023201",
+        "name":  "BOUTOUPA CAMARA COUNDA",
+        "id":  "b111883e-2926-4220-8060-88eaa320b76e",
+        "arrondissementId":  "d5c9ec92-9e55-41fe-989a-52d45b96ba47"
+    },
+    {
+        "codeCommune":  "02320201",
+        "codeArrondissement":  "023202",
+        "name":  "ENAMPORE",
+        "id":  "891e753e-d600-4b68-959b-10ff37a3a92c",
+        "arrondissementId":  "c752aede-cc83-4882-b063-56ebac37317a"
+    },
+    {
+        "codeCommune":  "02320202",
+        "codeArrondissement":  "023202",
+        "name":  "NYASSIA",
+        "id":  "8f6fe675-7794-4a5a-b9af-33042c40c7a8",
+        "arrondissementId":  "c752aede-cc83-4882-b063-56ebac37317a"
+    },
+    {
+        "codeCommune":  "03120101",
+        "codeArrondissement":  "031201",
+        "name":  "BABA GARAGE",
+        "id":  "23880534-0204-4729-9c88-892ece8eedd0",
+        "arrondissementId":  "e8909a9c-04b2-4f50-b4e6-500cb6613337"
+    },
+    {
+        "codeCommune":  "03120103",
+        "codeArrondissement":  "031201",
+        "name":  "KEUR SAMBA KANE",
+        "id":  "862555af-56cf-4159-b1ea-abfb47d55cdb",
+        "arrondissementId":  "e8909a9c-04b2-4f50-b4e6-500cb6613337"
+    },
+    {
+        "codeCommune":  "03120102",
+        "codeArrondissement":  "031201",
+        "name":  "DINGUIRAYE",
+        "id":  "992629ad-b986-47a5-add6-d9ab95c8d266",
+        "arrondissementId":  "e8909a9c-04b2-4f50-b4e6-500cb6613337"
+    },
+    {
+        "codeCommune":  "03120102",
+        "codeArrondissement":  "031201",
+        "name":  "DINGUIRAYE",
+        "id":  "9349d084-39b1-4247-8b00-b8ab1ff45804",
+        "arrondissementId":  "e8909a9c-04b2-4f50-b4e6-500cb6613337"
+    },
+    {
+        "codeCommune":  "03120201",
+        "codeArrondissement":  "031202",
+        "name":  "GAWANE",
+        "id":  "b45d4a5c-14cf-4687-a354-f670d85db04b",
+        "arrondissementId":  "53975f3d-85a8-49ad-afa0-85db63a74c9a"
+    },
+    {
+        "codeCommune":  "03120204",
+        "codeArrondissement":  "031202",
+        "name":  "REFANE",
+        "id":  "ab1174f5-5733-4f90-8eb4-e59c6e887464",
+        "arrondissementId":  "53975f3d-85a8-49ad-afa0-85db63a74c9a"
+    },
+    {
+        "codeCommune":  "03120203",
+        "codeArrondissement":  "031202",
+        "name":  "NGOGOM",
+        "id":  "74766401-512c-4b72-abd9-45975ba46f0d",
+        "arrondissementId":  "53975f3d-85a8-49ad-afa0-85db63a74c9a"
+    },
+    {
+        "codeCommune":  "03120202",
+        "codeArrondissement":  "031202",
+        "name":  "LAMBAYE",
+        "id":  "6cc88b80-48de-4159-81e5-b0a194dbfc0a",
+        "arrondissementId":  "53975f3d-85a8-49ad-afa0-85db63a74c9a"
+    },
+    {
+        "codeCommune":  "03120303",
+        "codeArrondissement":  "031203",
+        "name":  "NGOYE",
+        "id":  "6fc90f92-4913-4522-bd8d-aaa1522b5da9",
+        "arrondissementId":  "e348b644-15f6-4475-b167-260e3470cbbd"
+    },
+    {
+        "codeCommune":  "03120301",
+        "codeArrondissement":  "031203",
+        "name":  "NDANGALMA",
+        "id":  "417f2b5b-b19c-44a3-8b6b-d168bdf47f48",
+        "arrondissementId":  "e348b644-15f6-4475-b167-260e3470cbbd"
+    },
+    {
+        "codeCommune":  "03120304",
+        "codeArrondissement":  "031203",
+        "name":  "THIAKHAR",
+        "id":  "2dcf0b57-7992-4cda-80af-3eceaf9c4ed2",
+        "arrondissementId":  "e348b644-15f6-4475-b167-260e3470cbbd"
+    },
+    {
+        "codeCommune":  "03120302",
+        "codeArrondissement":  "031203",
+        "name":  "NDONDOL",
+        "id":  "4f4dffee-49e7-4c3b-81ac-58a7042d0970",
+        "arrondissementId":  "e348b644-15f6-4475-b167-260e3470cbbd"
+    },
+    {
+        "codeCommune":  "03220204",
+        "codeArrondissement":  "032202",
+        "name":  "TOCKY GARE",
+        "id":  "9a71daa4-d2ac-4fe6-a5ab-386dbdb5aef3",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220202",
+        "codeArrondissement":  "032202",
+        "name":  "NGOHE",
+        "id":  "641a8040-86e7-4f7a-a169-70683b2c3b94",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220201",
+        "codeArrondissement":  "032202",
+        "name":  "NDOULO",
+        "id":  "f8ce8f31-738a-4956-9180-70b144045f2a",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220205",
+        "codeArrondissement":  "032202",
+        "name":  "TOURE MBONDE",
+        "id":  "075354ff-6ad6-47ed-ab40-5fcb02d0c57a",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220203",
+        "codeArrondissement":  "032202",
+        "name":  "PATAR",
+        "id":  "a7368724-3922-42bf-b674-8df79cb6a0d5",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220203",
+        "codeArrondissement":  "032202",
+        "name":  "PATAR",
+        "id":  "80696c03-0caf-49c1-9c4c-f90862a925cb",
+        "arrondissementId":  "7fd8abf3-6322-4de3-9866-7f7cf579d45a"
+    },
+    {
+        "codeCommune":  "03220102",
+        "codeArrondissement":  "032201",
+        "name":  "GADE ESCALE",
+        "id":  "9c426360-13a4-47e0-9704-9a453601f162",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03220104",
+        "codeArrondissement":  "032201",
+        "name":  "KEUR NGALGOU",
+        "id":  "52bd37e9-5894-40da-9390-9da8e4ed8a38",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03220103",
+        "codeArrondissement":  "032201",
+        "name":  "NDINDY",
+        "id":  "1ae881f6-0e97-47f7-bbda-8fee7c42ec2c",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03220101",
+        "codeArrondissement":  "032201",
+        "name":  "DANKH SENE",
+        "id":  "d62f99b9-42b4-4cc4-ada1-08d481db8af9",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03220106",
+        "codeArrondissement":  "032201",
+        "name":  "TOUBA LAPPE",
+        "id":  "8b01d767-bbf2-4744-a495-9a217c313fb9",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03220105",
+        "codeArrondissement":  "032201",
+        "name":  "TAIBA MOUTOUPHA",
+        "id":  "23d56129-c5bc-4dbf-b621-2cb0e2a25b10",
+        "arrondissementId":  "ae349b0a-1cbc-429e-881c-0b145ea4d0c2"
+    },
+    {
+        "codeCommune":  "03320202",
+        "codeArrondissement":  "033202",
+        "name":  "MISSIRAH",
+        "id":  "3667e7fc-f0e4-4a77-8d68-ba23283757dd",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320204",
+        "codeArrondissement":  "033202",
+        "name":  "TOUBA FALL",
+        "id":  "75fbb98d-1b3f-4a17-94d4-695b64795da9",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320201",
+        "codeArrondissement":  "033202",
+        "name":  "DALLA NGABOU",
+        "id":  "275c4082-b18b-4c5a-a2c9-2b185c5d3b0a",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320205",
+        "codeArrondissement":  "033202",
+        "name":  "TOUBA MOSQUEE",
+        "id":  "f3fe60b7-d5c0-4df3-b304-dcdea1acfc7c",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320202",
+        "codeArrondissement":  "033202",
+        "name":  "MISSIRAH",
+        "id":  "f53e8950-c67a-4177-9b38-62cb24f9a685",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320203",
+        "codeArrondissement":  "033202",
+        "name":  "NGAYE",
+        "id":  "378b8c6c-f465-40a6-81ce-52dc78e69682",
+        "arrondissementId":  "fe1e69aa-3e0b-4b9f-9b54-f260c86cfb57"
+    },
+    {
+        "codeCommune":  "03320106",
+        "codeArrondissement":  "033201",
+        "name":  "TOUBA MBOUL",
+        "id":  "b1020203-6013-42c8-9b32-d1118a1e4832",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320103",
+        "codeArrondissement":  "033201",
+        "name":  "KAEL",
+        "id":  "c0ebdf09-ae1d-40bf-a348-51f4e9015034",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320107",
+        "codeArrondissement":  "033201",
+        "name":  "DAROU NAHIM",
+        "id":  "659a0ebf-3c32-4e26-9438-9c37315c9460",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320102",
+        "codeArrondissement":  "033201",
+        "name":  "DAROU SALAM TYP",
+        "id":  "eef351d9-af75-4c81-ae96-6681f038d27b",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320105",
+        "codeArrondissement":  "033201",
+        "name":  "NDIOUMANE T. THIEKENE",
+        "id":  "7832eb6f-42d8-4826-ae13-04bf12bc9ece",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320101",
+        "codeArrondissement":  "033201",
+        "name":  "DENDEYE GOUYE GUI",
+        "id":  "c74dc85e-48a9-4bc6-af10-3359387e4354",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320104",
+        "codeArrondissement":  "033201",
+        "name":  "MADINA",
+        "id":  "88b54f6b-057e-4bdf-b67b-73ba33e4d805",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320108",
+        "codeArrondissement":  "033201",
+        "name":  "TAIBA THIEKENE",
+        "id":  "a301b782-57e4-400a-ae21-fb9bfd2e34b6",
+        "arrondissementId":  "a5838113-6169-43b9-a8f0-51475b635b5e"
+    },
+    {
+        "codeCommune":  "03320302",
+        "codeArrondissement":  "033203",
+        "name":  "TAIF",
+        "id":  "77897688-3ab6-4375-a9d0-ebfd3d2fc7cb",
+        "arrondissementId":  "d5b97cc0-600f-4738-a8de-fa04094c6c3e"
+    },
+    {
+        "codeCommune":  "03320301",
+        "codeArrondissement":  "033203",
+        "name":  "SADIO",
+        "id":  "fbab0566-5298-42fc-8aa4-aed6f758cfc4",
+        "arrondissementId":  "d5b97cc0-600f-4738-a8de-fa04094c6c3e"
+    },
+    {
+        "codeCommune":  "04320104",
+        "codeArrondissement":  "043201",
+        "name":  "MPAL",
+        "id":  "f25b7b2e-9ba5-4cd1-b1b3-8d107455dba9",
+        "arrondissementId":  "f6e74785-cc79-4abe-b6fb-18aad342dd0a"
+    },
+    {
+        "codeCommune":  "04320101",
+        "codeArrondissement":  "043201",
+        "name":  "GANDON",
+        "id":  "4c04854c-2773-4885-bbcb-ffbf185aec1e",
+        "arrondissementId":  "f6e74785-cc79-4abe-b6fb-18aad342dd0a"
+    },
+    {
+        "codeCommune":  "04320103",
+        "codeArrondissement":  "043201",
+        "name":  "NDIEBENE GANDIOLE",
+        "id":  "c659b3b4-b6c1-46c1-9b21-3e033408398b",
+        "arrondissementId":  "f6e74785-cc79-4abe-b6fb-18aad342dd0a"
+    },
+    {
+        "codeCommune":  "04320102",
+        "codeArrondissement":  "043201",
+        "name":  "FASS NGOM",
+        "id":  "79ed3db2-f6e9-44c0-b3d5-9184bb4bf035",
+        "arrondissementId":  "f6e74785-cc79-4abe-b6fb-18aad342dd0a"
+    },
+    {
+        "codeCommune":  "04120102",
+        "codeArrondissement":  "041201",
+        "name":  "BOKHOL",
+        "id":  "4b4c9930-0967-4832-ae88-789b26f0dfe8",
+        "arrondissementId":  "82e4254c-29ac-4abf-b722-0db177fad124"
+    },
+    {
+        "codeCommune":  "04120101",
+        "codeArrondissement":  "041201",
+        "name":  "MBANE",
+        "id":  "92fee94b-6cc7-4fba-b46c-2e4325d789ce",
+        "arrondissementId":  "82e4254c-29ac-4abf-b722-0db177fad124"
+    },
+    {
+        "codeCommune":  "04120104",
+        "codeArrondissement":  "041201",
+        "name":  "NDOMBO SANDJIRY",
+        "id":  "d777c1be-2d6e-419b-9d31-08b0bbc58595",
+        "arrondissementId":  "82e4254c-29ac-4abf-b722-0db177fad124"
+    },
+    {
+        "codeCommune":  "04120103",
+        "codeArrondissement":  "041201",
+        "name":  "GAE",
+        "id":  "259d930e-c3c9-4188-a4d4-2a67bf91295a",
+        "arrondissementId":  "82e4254c-29ac-4abf-b722-0db177fad124"
+    },
+    {
+        "codeCommune":  "04120203",
+        "codeArrondissement":  "041202",
+        "name":  "RONKH",
+        "id":  "7960b293-2049-42ca-bb12-2b269b8c8e9c",
+        "arrondissementId":  "749c7529-76e1-44fa-ad4e-926821899fa0"
+    },
+    {
+        "codeCommune":  "04120201",
+        "codeArrondissement":  "041202",
+        "name":  "DIAMA",
+        "id":  "54fef807-c7d6-412c-a079-05d792ef4045",
+        "arrondissementId":  "749c7529-76e1-44fa-ad4e-926821899fa0"
+    },
+    {
+        "codeCommune":  "04120204",
+        "codeArrondissement":  "041202",
+        "name":  "ROSS BETHIO",
+        "id":  "73a1c017-62c7-4624-a639-2ea0c9d43272",
+        "arrondissementId":  "749c7529-76e1-44fa-ad4e-926821899fa0"
+    },
+    {
+        "codeCommune":  "04120202",
+        "codeArrondissement":  "041202",
+        "name":  "NGNITH",
+        "id":  "7ecf9a6f-9f11-4425-b436-e87c43628cad",
+        "arrondissementId":  "749c7529-76e1-44fa-ad4e-926821899fa0"
+    },
+    {
+        "codeCommune":  "04120205",
+        "codeArrondissement":  "041202",
+        "name":  "ROSSO SENEGAL",
+        "id":  "08f56219-dc4d-477d-bb25-12a05fe802be",
+        "arrondissementId":  "749c7529-76e1-44fa-ad4e-926821899fa0"
+    },
+    {
+        "codeCommune":  "04220103",
+        "codeArrondissement":  "042201",
+        "name":  "MERY",
+        "id":  "b46093d1-1b54-421e-b502-2395eb7a9dce",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220104",
+        "codeArrondissement":  "042201",
+        "name":  "AERE LAO",
+        "id":  "96361a84-8d7d-4ccd-83ca-00032b788d5b",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220105",
+        "codeArrondissement":  "042201",
+        "name":  "GOLLERE",
+        "id":  "6fbf88b5-a95e-471c-92fc-9c800affbef0",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220102",
+        "codeArrondissement":  "042201",
+        "name":  "DOUMGA LAO",
+        "id":  "26c05986-ada7-478a-a7cb-c51912f58d41",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220107",
+        "codeArrondissement":  "042201",
+        "name":  "WALALDE",
+        "id":  "bb8f8955-70d1-4a3f-96bb-3aadc05f5604",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220101",
+        "codeArrondissement":  "042201",
+        "name":  "MEDINA NDIATHBE",
+        "id":  "0fc5dd19-ce14-4e37-b2b3-e24bb259ba22",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220106",
+        "codeArrondissement":  "042201",
+        "name":  "MBOUMBA",
+        "id":  "4c741594-dfbd-4309-ab8f-903490f90bc2",
+        "arrondissementId":  "80f28335-5fc0-4fd0-b080-f7516737ce09"
+    },
+    {
+        "codeCommune":  "04220403",
+        "codeArrondissement":  "042204",
+        "name":  "GUEDE VILLAGE",
+        "id":  "57f20e3a-b7b5-4eb3-8638-da158bbaf7a1",
+        "arrondissementId":  "d11a33fc-0f21-4a42-8f50-07aa16d7831f"
+    },
+    {
+        "codeCommune":  "04220406",
+        "codeArrondissement":  "042204",
+        "name":  "GUEDE CHANTIER",
+        "id":  "f724d086-b1ca-4077-b4b6-0f20e6ac6458",
+        "arrondissementId":  "d11a33fc-0f21-4a42-8f50-07aa16d7831f"
+    },
+    {
+        "codeCommune":  "04220402",
+        "codeArrondissement":  "042204",
+        "name":  "GAMADJI SARE",
+        "id":  "38781e35-23fd-42bd-943c-34d27a4ba2d6",
+        "arrondissementId":  "d11a33fc-0f21-4a42-8f50-07aa16d7831f"
+    },
+    {
+        "codeCommune":  "04220401",
+        "codeArrondissement":  "042204",
+        "name":  "DODEL",
+        "id":  "6735bbd2-c8e2-492a-8161-eaeefc21c223",
+        "arrondissementId":  "d11a33fc-0f21-4a42-8f50-07aa16d7831f"
+    },
+    {
+        "codeCommune":  "04220405",
+        "codeArrondissement":  "042204",
+        "name":  "DEMETTE",
+        "id":  "c5f1f912-f17e-49b7-aca3-9efdd69fe448",
+        "arrondissementId":  "d11a33fc-0f21-4a42-8f50-07aa16d7831f"
+    },
+    {
+        "codeCommune":  "04220202",
+        "codeArrondissement":  "042202",
+        "name":  "MBOLO BIRANE",
+        "id":  "0b9ed6b6-fbe8-498f-ad45-f54bfdbdfc76",
+        "arrondissementId":  "5c4c6411-3d01-4eac-aaae-1dc01e48d9c2"
+    },
+    {
+        "codeCommune":  "04220204",
+        "codeArrondissement":  "042202",
+        "name":  "PETE",
+        "id":  "5a9ce35c-0a4b-499b-b35f-e15a4eeb0e15",
+        "arrondissementId":  "5c4c6411-3d01-4eac-aaae-1dc01e48d9c2"
+    },
+    {
+        "codeCommune":  "04220203",
+        "codeArrondissement":  "042202",
+        "name":  "GALOYA TOUCOULEUR",
+        "id":  "4c664223-2be8-47e9-bd89-74c7861dc470",
+        "arrondissementId":  "5c4c6411-3d01-4eac-aaae-1dc01e48d9c2"
+    },
+    {
+        "codeCommune":  "04220201",
+        "codeArrondissement":  "042202",
+        "name":  "BOKI DIALLOUBE",
+        "id":  "4f1a8c28-577b-4ed4-9e15-6669095ba5d0",
+        "arrondissementId":  "5c4c6411-3d01-4eac-aaae-1dc01e48d9c2"
+    },
+    {
+        "codeCommune":  "04220301",
+        "codeArrondissement":  "042203",
+        "name":  "FANAYE",
+        "id":  "4507108c-0821-433e-a62a-fede932304e2",
+        "arrondissementId":  "89d50a51-bcb1-410c-8b81-ad44966d5eb0"
+    },
+    {
+        "codeCommune":  "04220302",
+        "codeArrondissement":  "042203",
+        "name":  "NDIAYENE PENDAO",
+        "id":  "676ecb1d-923d-4bae-b6fa-7af28cebdc85",
+        "arrondissementId":  "89d50a51-bcb1-410c-8b81-ad44966d5eb0"
+    },
+    {
+        "codeCommune":  "04220303",
+        "codeArrondissement":  "042203",
+        "name":  "NIANDANE",
+        "id":  "354422c6-8587-45fd-a0a2-34fcb2806fa0",
+        "arrondissementId":  "89d50a51-bcb1-410c-8b81-ad44966d5eb0"
+    },
+    {
+        "codeCommune":  "05120201",
+        "codeArrondissement":  "051202",
+        "name":  "BELE",
+        "id":  "31048c6b-7c75-4087-8395-0e66a5cd3976",
+        "arrondissementId":  "11147fd2-e68a-4f63-965e-555cb13e0e86"
+    },
+    {
+        "codeCommune":  "05120202",
+        "codeArrondissement":  "051202",
+        "name":  "SINTHIOU FISSA",
+        "id":  "6e016c34-4fae-4893-8381-130b6117f67c",
+        "arrondissementId":  "11147fd2-e68a-4f63-965e-555cb13e0e86"
+    },
+    {
+        "codeCommune":  "05120203",
+        "codeArrondissement":  "051202",
+        "name":  "KIDIRA",
+        "id":  "1ddaa8f1-514f-4518-ba7d-1f90c1611394",
+        "arrondissementId":  "11147fd2-e68a-4f63-965e-555cb13e0e86"
+    },
+    {
+        "codeCommune":  "05120103",
+        "codeArrondissement":  "051201",
+        "name":  "SADATOU",
+        "id":  "dc88ebe5-8b9e-46fb-97c6-4b28d0b35ddb",
+        "arrondissementId":  "6cf4a5bb-c361-4d0b-ba27-b66f082557ed"
+    },
+    {
+        "codeCommune":  "05120104",
+        "codeArrondissement":  "051201",
+        "name":  "TOUMBOURA",
+        "id":  "11d14a5c-0673-4978-9275-4913d0c88551",
+        "arrondissementId":  "6cf4a5bb-c361-4d0b-ba27-b66f082557ed"
+    },
+    {
+        "codeCommune":  "05120102",
+        "codeArrondissement":  "051201",
+        "name":  "MADINA FOULBE",
+        "id":  "a17e9899-a011-4f4b-a698-da84d5060435",
+        "arrondissementId":  "6cf4a5bb-c361-4d0b-ba27-b66f082557ed"
+    },
+    {
+        "codeCommune":  "05120101",
+        "codeArrondissement":  "051201",
+        "name":  "GATHIARY",
+        "id":  "5480bbed-fe51-497e-8766-9f36d8494814",
+        "arrondissementId":  "6cf4a5bb-c361-4d0b-ba27-b66f082557ed"
+    },
+    {
+        "codeCommune":  "05120302",
+        "codeArrondissement":  "051203",
+        "name":  "GABOU",
+        "id":  "3946b304-6fc3-448f-b9d0-5e71a70e5be1",
+        "arrondissementId":  "2e4cf54f-e849-49e3-8bdd-303c77bfa69e"
+    },
+    {
+        "codeCommune":  "05120303",
+        "codeArrondissement":  "051203",
+        "name":  "MOUDERY",
+        "id":  "600bacb4-5419-415d-becd-8a62232bbcc7",
+        "arrondissementId":  "2e4cf54f-e849-49e3-8bdd-303c77bfa69e"
+    },
+    {
+        "codeCommune":  "05120301",
+        "codeArrondissement":  "051203",
+        "name":  "BALLOU",
+        "id":  "4e3c2f50-853e-4068-b06d-c55d4622f665",
+        "arrondissementId":  "2e4cf54f-e849-49e3-8bdd-303c77bfa69e"
+    },
+    {
+        "codeCommune":  "05120304",
+        "codeArrondissement":  "051203",
+        "name":  "DIAWARA",
+        "id":  "585e80d4-15e8-4ee7-ae76-8e7d1e708a82",
+        "arrondissementId":  "2e4cf54f-e849-49e3-8bdd-303c77bfa69e"
+    },
+    {
+        "codeCommune":  "05320101",
+        "codeArrondissement":  "053201",
+        "name":  "BALA",
+        "id":  "c92a9e0f-b030-488f-8da2-cbe36624e84b",
+        "arrondissementId":  "3db8a5d9-b67f-4a53-abfe-5c56ce7141d2"
+    },
+    {
+        "codeCommune":  "05320102",
+        "codeArrondissement":  "053201",
+        "name":  "GOUMBAYEL",
+        "id":  "72dd7b09-7b88-41ec-8225-2b96063547e3",
+        "arrondissementId":  "3db8a5d9-b67f-4a53-abfe-5c56ce7141d2"
+    },
+    {
+        "codeCommune":  "05320103",
+        "codeArrondissement":  "053201",
+        "name":  "KOAR",
+        "id":  "dbedb095-a2e0-40ec-b52e-1ac62d00331c",
+        "arrondissementId":  "3db8a5d9-b67f-4a53-abfe-5c56ce7141d2"
+    },
+    {
+        "codeCommune":  "05320303",
+        "codeArrondissement":  "053203",
+        "name":  "DIANKE MAKHA",
+        "id":  "2ef7f914-8321-45ac-8664-348232840383",
+        "arrondissementId":  "977033b1-f34c-462f-9264-afaa91086ad8"
+    },
+    {
+        "codeCommune":  "05320302",
+        "codeArrondissement":  "053203",
+        "name":  "BOUTOUCOUFARA",
+        "id":  "53956bc1-d23a-4f6e-9ec2-88abadf3485f",
+        "arrondissementId":  "977033b1-f34c-462f-9264-afaa91086ad8"
+    },
+    {
+        "codeCommune":  "05320301",
+        "codeArrondissement":  "053203",
+        "name":  "BANI ISRAEL",
+        "id":  "efc02db0-127e-4bf2-9e00-e3f159e38d37",
+        "arrondissementId":  "977033b1-f34c-462f-9264-afaa91086ad8"
+    },
+    {
+        "codeCommune":  "05320304",
+        "codeArrondissement":  "053203",
+        "name":  "KOMOTI",
+        "id":  "e20a407a-6c4c-492c-a9d8-2d4360914fdc",
+        "arrondissementId":  "977033b1-f34c-462f-9264-afaa91086ad8"
+    },
+    {
+        "codeCommune":  "05320402",
+        "codeArrondissement":  "053204",
+        "name":  "SINTHIOU BOCAR ALI",
+        "id":  "6d865ed7-ade5-4294-b103-bdac0efe6ff6",
+        "arrondissementId":  "52d48250-cd0d-4f85-baa4-a099fe04c62f"
+    },
+    {
+        "codeCommune":  "05320401",
+        "codeArrondissement":  "053204",
+        "name":  "KOULOR",
+        "id":  "ee9aa354-d5b6-46b1-ac78-d2a087eb9f68",
+        "arrondissementId":  "52d48250-cd0d-4f85-baa4-a099fe04c62f"
+    },
+    {
+        "codeCommune":  "05320403",
+        "codeArrondissement":  "053204",
+        "name":  "KOTHIARY",
+        "id":  "ddb44bab-c6a3-41a3-bdb1-12e5c2a1c242",
+        "arrondissementId":  "52d48250-cd0d-4f85-baa4-a099fe04c62f"
+    },
+    {
+        "codeCommune":  "05320204",
+        "codeArrondissement":  "053202",
+        "name":  "SINTHIOU MAMADOU BOUBOU",
+        "id":  "6a291153-cb7c-4524-8bd8-0ed95fc48a18",
+        "arrondissementId":  "a4ac7dec-72a3-4de9-af61-559f20659394"
+    },
+    {
+        "codeCommune":  "05320202",
+        "codeArrondissement":  "053202",
+        "name":  "BOYNGUEL BAMBA",
+        "id":  "6562adf8-64d0-4b26-b9da-4192e86ce7f6",
+        "arrondissementId":  "a4ac7dec-72a3-4de9-af61-559f20659394"
+    },
+    {
+        "codeCommune":  "05320201",
+        "codeArrondissement":  "053202",
+        "name":  "DOUGUE",
+        "id":  "279e21e3-4015-47d6-8e8b-a388cd018680",
+        "arrondissementId":  "a4ac7dec-72a3-4de9-af61-559f20659394"
+    },
+    {
+        "codeCommune":  "05320203",
+        "codeArrondissement":  "053202",
+        "name":  "KOUSSAN",
+        "id":  "d1cddbcd-7216-48aa-b04b-9820c9fa7cd4",
+        "arrondissementId":  "a4ac7dec-72a3-4de9-af61-559f20659394"
+    },
+    {
+        "codeCommune":  "05220101",
+        "codeArrondissement":  "052201",
+        "name":  "KOUSSANAR",
+        "id":  "95a6f109-0ed8-4944-aff3-a0bd4b4c35eb",
+        "arrondissementId":  "ecb07419-2c58-416f-8180-2e1e73e6864a"
+    },
+    {
+        "codeCommune":  "05220102",
+        "codeArrondissement":  "052201",
+        "name":  "SINTHIOU MALEME",
+        "id":  "1731bdf7-cc19-411f-bf22-e7cf88617601",
+        "arrondissementId":  "ecb07419-2c58-416f-8180-2e1e73e6864a"
+    },
+    {
+        "codeCommune":  "05220202",
+        "codeArrondissement":  "052202",
+        "name":  "NDOGA BABACAR",
+        "id":  "d3513977-256d-477b-a9d3-460855877b3e",
+        "arrondissementId":  "2e734584-f071-4201-a3b3-6cf855423833"
+    },
+    {
+        "codeCommune":  "05220203",
+        "codeArrondissement":  "052202",
+        "name":  "NIANI TOUCOULEUR",
+        "id":  "a4e1dfa9-ae8d-47e0-b87f-a9a31a0c5fb1",
+        "arrondissementId":  "2e734584-f071-4201-a3b3-6cf855423833"
+    },
+    {
+        "codeCommune":  "05220201",
+        "codeArrondissement":  "052202",
+        "name":  "MAKACOULIBANTANG",
+        "id":  "cdcd0ff3-5761-4c28-9cf7-5f31e2f7f51f",
+        "arrondissementId":  "2e734584-f071-4201-a3b3-6cf855423833"
+    },
+    {
+        "codeCommune":  "05220301",
+        "codeArrondissement":  "052203",
+        "name":  "DIALACOTO",
+        "id":  "80dacc4a-8d23-4a94-bb83-1660c918817a",
+        "arrondissementId":  "0125c146-d43b-45c5-858a-9573613e38b7"
+    },
+    {
+        "codeCommune":  "05220303",
+        "codeArrondissement":  "052203",
+        "name":  "NETTEBOULOU",
+        "id":  "e18b8978-da0a-4503-8f29-afcbc11cc1f5",
+        "arrondissementId":  "0125c146-d43b-45c5-858a-9573613e38b7"
+    },
+    {
+        "codeCommune":  "05420104",
+        "codeArrondissement":  "054201",
+        "name":  "NDAME",
+        "id":  "25c5e835-5275-4431-8c40-bae7cdafc55d",
+        "arrondissementId":  "d6dec57c-75b0-488f-b662-2c4ca5bf6dc2"
+    },
+    {
+        "codeCommune":  "05420101",
+        "codeArrondissement":  "054201",
+        "name":  "BAMBA NDIAYENE (BAMBA THIALENE)",
+        "id":  "d9d25ddb-e76f-4909-b0de-87921ab07c18",
+        "arrondissementId":  "d6dec57c-75b0-488f-b662-2c4ca5bf6dc2"
+    },
+    {
+        "codeCommune":  "05420102",
+        "codeArrondissement":  "054201",
+        "name":  "KAHENE",
+        "id":  "d6420a38-9389-442d-b953-52a52a22dd56",
+        "arrondissementId":  "d6dec57c-75b0-488f-b662-2c4ca5bf6dc2"
+    },
+    {
+        "codeCommune":  "05420103",
+        "codeArrondissement":  "054201",
+        "name":  "MERETO",
+        "id":  "c8a7866b-3a79-43a9-888d-83fe5c029507",
+        "arrondissementId":  "d6dec57c-75b0-488f-b662-2c4ca5bf6dc2"
+    },
+    {
+        "codeCommune":  "05420204",
+        "codeArrondissement":  "054202",
+        "name":  "PAYAR",
+        "id":  "383845fd-8e95-4c46-bbf0-58ee2bd3a5f4",
+        "arrondissementId":  "baaa8b65-b2fa-472b-bcd6-b5532ef25133"
+    },
+    {
+        "codeCommune":  "05420205",
+        "codeArrondissement":  "054202",
+        "name":  "MALEME NIANI",
+        "id":  "d761e4eb-ba80-4410-b1be-8fa586ff076b",
+        "arrondissementId":  "baaa8b65-b2fa-472b-bcd6-b5532ef25133"
+    },
+    {
+        "codeCommune":  "05420201",
+        "codeArrondissement":  "054202",
+        "name":  "KOUTHIA GAYDI",
+        "id":  "09839a9f-8bb5-44a0-9193-bf60f0fa394c",
+        "arrondissementId":  "baaa8b65-b2fa-472b-bcd6-b5532ef25133"
+    },
+    {
+        "codeCommune":  "05420202",
+        "codeArrondissement":  "054202",
+        "name":  "KOUTHIABA OUOLOF",
+        "id":  "dd9315bc-8ecf-4fbe-9bf1-e83fdc4ef45e",
+        "arrondissementId":  "baaa8b65-b2fa-472b-bcd6-b5532ef25133"
+    },
+    {
+        "codeCommune":  "05420203",
+        "codeArrondissement":  "054202",
+        "name":  "PASS KOTO",
+        "id":  "0327dc44-4f65-4c4e-a57e-7750cdc87e39",
+        "arrondissementId":  "baaa8b65-b2fa-472b-bcd6-b5532ef25133"
+    },
+    {
+        "codeCommune":  "06120204",
+        "codeArrondissement":  "061202",
+        "name":  "NDOFFANE",
+        "id":  "e2d38c25-f759-4358-968c-ad60285874f8",
+        "arrondissementId":  "a9d18e7b-78ae-4e40-b4a2-ce8b2c14f223"
+    },
+    {
+        "codeCommune":  "06120201",
+        "codeArrondissement":  "061202",
+        "name":  "LATMINGUE",
+        "id":  "4946c75c-2d78-4325-a68f-af719438898d",
+        "arrondissementId":  "a9d18e7b-78ae-4e40-b4a2-ce8b2c14f223"
+    },
+    {
+        "codeCommune":  "06120202",
+        "codeArrondissement":  "061202",
+        "name":  "THIARE",
+        "id":  "e9cbfc03-602a-43fd-853c-614202fa5abf",
+        "arrondissementId":  "a9d18e7b-78ae-4e40-b4a2-ce8b2c14f223"
+    },
+    {
+        "codeCommune":  "06120203",
+        "codeArrondissement":  "061202",
+        "name":  "KEUR BAKA",
+        "id":  "3f040b8e-d99d-4191-a171-856a469b48ae",
+        "arrondissementId":  "a9d18e7b-78ae-4e40-b4a2-ce8b2c14f223"
+    },
+    {
+        "codeCommune":  "06120102",
+        "codeArrondissement":  "061201",
+        "name":  "NDIAFFATE",
+        "id":  "5fe03916-a4b4-4ace-af9e-426e2a5878e6",
+        "arrondissementId":  "3aaeab64-c88c-443b-803f-0345e303b7c1"
+    },
+    {
+        "codeCommune":  "06120101",
+        "codeArrondissement":  "061201",
+        "name":  "KEUR SOCE",
+        "id":  "7885b389-807a-431d-850d-1c403280f06f",
+        "arrondissementId":  "3aaeab64-c88c-443b-803f-0345e303b7c1"
+    },
+    {
+        "codeCommune":  "06120103",
+        "codeArrondissement":  "061201",
+        "name":  "NDIEDIENG",
+        "id":  "e3270e84-6594-45cc-b2b2-032a94ce5cbe",
+        "arrondissementId":  "3aaeab64-c88c-443b-803f-0345e303b7c1"
+    },
+    {
+        "codeCommune":  "06120304",
+        "codeArrondissement":  "061203",
+        "name":  "GANDIAYE",
+        "id":  "57fecb87-027b-4a66-9482-05a9b9beb752",
+        "arrondissementId":  "0ee7f158-d764-4e50-a016-ab889c77bca4"
+    },
+    {
+        "codeCommune":  "06120302",
+        "codeArrondissement":  "061203",
+        "name":  "NDIEBEL",
+        "id":  "3ff59aa1-f88f-4ba5-8f9d-a6f9eabb3c0c",
+        "arrondissementId":  "0ee7f158-d764-4e50-a016-ab889c77bca4"
+    },
+    {
+        "codeCommune":  "06120301",
+        "codeArrondissement":  "061203",
+        "name":  "DYA",
+        "id":  "c2cbd626-d5e0-4fd3-9cab-a550f98887f3",
+        "arrondissementId":  "0ee7f158-d764-4e50-a016-ab889c77bca4"
+    },
+    {
+        "codeCommune":  "06120303",
+        "codeArrondissement":  "061203",
+        "name":  "THIOMBY",
+        "id":  "18a413c1-c493-4b29-a21f-c74750ff4135",
+        "arrondissementId":  "0ee7f158-d764-4e50-a016-ab889c77bca4"
+    },
+    {
+        "codeCommune":  "06120305",
+        "codeArrondissement":  "061203",
+        "name":  "SIBASSOR",
+        "id":  "ff2cef5d-07a3-41ab-b6e7-61a97d1ad66b",
+        "arrondissementId":  "0ee7f158-d764-4e50-a016-ab889c77bca4"
+    },
+    {
+        "codeCommune":  "06220102",
+        "codeArrondissement":  "062201",
+        "name":  "MEDINA SABAKH",
+        "id":  "1afe1b29-3de9-4608-8496-550867baa5de",
+        "arrondissementId":  "6b1d3716-a8b1-42ac-86cc-a91e844558ef"
+    },
+    {
+        "codeCommune":  "06220103",
+        "codeArrondissement":  "062201",
+        "name":  "NGAYENE",
+        "id":  "1eb84997-b9df-4c6e-b2c7-4df272181f9b",
+        "arrondissementId":  "6b1d3716-a8b1-42ac-86cc-a91e844558ef"
+    },
+    {
+        "codeCommune":  "06220101",
+        "codeArrondissement":  "062201",
+        "name":  "KAYEMOR",
+        "id":  "16f3b3ab-a4aa-41e7-a0c9-415c1419cb9e",
+        "arrondissementId":  "6b1d3716-a8b1-42ac-86cc-a91e844558ef"
+    },
+    {
+        "codeCommune":  "06220205",
+        "codeArrondissement":  "062202",
+        "name":  "DABALY",
+        "id":  "dc7b5a36-65a6-4e9c-be03-ca05fb77de19",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220206",
+        "codeArrondissement":  "062202",
+        "name":  "DAROU SALAM",
+        "id":  "41b67017-3100-4f36-b48b-b61da18bd2cc",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220203",
+        "codeArrondissement":  "062202",
+        "name":  "POROKHANE",
+        "id":  "c06cddbb-dbc1-45a1-a512-95f85df2340c",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220202",
+        "codeArrondissement":  "062202",
+        "name":  "PAOSKOTO",
+        "id":  "f2c3d525-cc80-4bc6-b3c1-b9c8e8682a04",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220201",
+        "codeArrondissement":  "062202",
+        "name":  "GAINTHE KAYE",
+        "id":  "f5b56ea4-357c-41db-bb26-495978b881e4",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220204",
+        "codeArrondissement":  "062202",
+        "name":  "TAIBA NIASSENE",
+        "id":  "fa7bfd21-c0a9-405d-aaa3-c23e3ce6b6ab",
+        "arrondissementId":  "6c6136b8-b261-46df-b9e5-d3bd0e09f40e"
+    },
+    {
+        "codeCommune":  "06220303",
+        "codeArrondissement":  "062203",
+        "name":  "WACK NGOUNA",
+        "id":  "082ae078-016a-45b8-bb66-aacfd473edaf",
+        "arrondissementId":  "bd63e1ba-0cec-4ddb-a6b3-5df804284eec"
+    },
+    {
+        "codeCommune":  "06220301",
+        "codeArrondissement":  "062203",
+        "name":  "KEUR MABA DIAKHOU",
+        "id":  "8c01b2bb-dfc1-4fd0-8bfc-935bae9dfbce",
+        "arrondissementId":  "bd63e1ba-0cec-4ddb-a6b3-5df804284eec"
+    },
+    {
+        "codeCommune":  "06220304",
+        "codeArrondissement":  "062203",
+        "name":  "KEUR MANDONGO",
+        "id":  "e0a26fe9-5f64-4939-901c-fcef3305320c",
+        "arrondissementId":  "bd63e1ba-0cec-4ddb-a6b3-5df804284eec"
+    },
+    {
+        "codeCommune":  "06220302",
+        "codeArrondissement":  "062203",
+        "name":  "NDRAME ESCALE",
+        "id":  "05c5bede-0d73-43e4-933a-7331c3f1ce55",
+        "arrondissementId":  "bd63e1ba-0cec-4ddb-a6b3-5df804284eec"
+    },
+    {
+        "codeCommune":  "06220305",
+        "codeArrondissement":  "062203",
+        "name":  "KEUR MADIABEL",
+        "id":  "01675000-594b-4df7-a322-50c161a434f5",
+        "arrondissementId":  "bd63e1ba-0cec-4ddb-a6b3-5df804284eec"
+    },
+    {
+        "codeCommune":  "06320105",
+        "codeArrondissement":  "063201",
+        "name":  "FASS",
+        "id":  "e5fddef6-cd99-4db5-8baf-f67378bdc1f7",
+        "arrondissementId":  "97ceae8a-9246-4a28-b9c7-3b8e599fa989"
+    },
+    {
+        "codeCommune":  "06320101",
+        "codeArrondissement":  "063201",
+        "name":  "MBADAKHOUNE",
+        "id":  "5dffba1a-5fab-4ff9-9394-b2bfe14e91a2",
+        "arrondissementId":  "97ceae8a-9246-4a28-b9c7-3b8e599fa989"
+    },
+    {
+        "codeCommune":  "06320102",
+        "codeArrondissement":  "063201",
+        "name":  "NDIAGO",
+        "id":  "7f77d699-bb99-4720-a774-83bbe2021c67",
+        "arrondissementId":  "97ceae8a-9246-4a28-b9c7-3b8e599fa989"
+    },
+    {
+        "codeCommune":  "06320103",
+        "codeArrondissement":  "063201",
+        "name":  "NGATHIE NAOUDE",
+        "id":  "b1c00676-b26c-43c7-a57f-acf10649d60d",
+        "arrondissementId":  "97ceae8a-9246-4a28-b9c7-3b8e599fa989"
+    },
+    {
+        "codeCommune":  "06320104",
+        "codeArrondissement":  "063201",
+        "name":  "KHELCOM BIRANE",
+        "id":  "e3ef8079-68f4-4f53-a6c7-e1a5cec738b0",
+        "arrondissementId":  "97ceae8a-9246-4a28-b9c7-3b8e599fa989"
+    },
+    {
+        "codeCommune":  "06320204",
+        "codeArrondissement":  "063202",
+        "name":  "DARA MBOSS",
+        "id":  "77010ae3-9693-42df-9812-0649606f7b5f",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "06320205",
+        "codeArrondissement":  "063202",
+        "name":  "PANAL OUOLOF",
+        "id":  "e6763cb0-739b-4a9f-aa9f-595b3235100b",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "06320201",
+        "codeArrondissement":  "063202",
+        "name":  "GAGNICK",
+        "id":  "742df63a-b3b4-4ccd-8fd0-74fb829cf9d9",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "06320202",
+        "codeArrondissement":  "063202",
+        "name":  "NGUELOU",
+        "id":  "9f6960c1-feff-439c-841b-b95949728fb1",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "06320203",
+        "codeArrondissement":  "063202",
+        "name":  "OUROUR",
+        "id":  "87a898a1-9830-4df9-9d63-6ae65ade20f5",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "06320206",
+        "codeArrondissement":  "063202",
+        "name":  "MBOSS",
+        "id":  "a9b427f0-5cbb-44c5-ab97-edb2dbaba0d2",
+        "arrondissementId":  "b026ec4e-8b7b-4cb8-bfed-3e2392e93538"
+    },
+    {
+        "codeCommune":  "07220302",
+        "codeArrondissement":  "072203",
+        "name":  "FANDENE",
+        "id":  "a288b14d-0bdb-4a13-af7c-9e2201834d61",
+        "arrondissementId":  "33f585b6-e35b-428f-96b5-420dfcc20f24"
+    },
+    {
+        "codeCommune":  "07220304",
+        "codeArrondissement":  "072203",
+        "name":  "KAYAR",
+        "id":  "c1326e89-fa59-4342-8759-ab56f2a7301a",
+        "arrondissementId":  "33f585b6-e35b-428f-96b5-420dfcc20f24"
+    },
+    {
+        "codeCommune":  "07220303",
+        "codeArrondissement":  "072203",
+        "name":  "KEUR MOUSSEU (KEUR MOUSSA)",
+        "id":  "a78dc8a0-232c-46ff-976e-e7cdac7182f3",
+        "arrondissementId":  "33f585b6-e35b-428f-96b5-420dfcc20f24"
+    },
+    {
+        "codeCommune":  "07220301",
+        "codeArrondissement":  "072203",
+        "name":  "DIENDER GUEDJI",
+        "id":  "9f81f3e1-902e-4217-80d4-48b08271d520",
+        "arrondissementId":  "33f585b6-e35b-428f-96b5-420dfcc20f24"
+    },
+    {
+        "codeCommune":  "07220101",
+        "codeArrondissement":  "072201",
+        "name":  "NOTTO",
+        "id":  "294b43a1-a517-4fbf-8fdb-126436e834d7",
+        "arrondissementId":  "04cb957d-f727-4a8c-a085-889aeb439175"
+    },
+    {
+        "codeCommune":  "07220102",
+        "codeArrondissement":  "072201",
+        "name":  "TASSETTE",
+        "id":  "aba336e9-119b-4b9a-bd40-fe2034ca0d0e",
+        "arrondissementId":  "04cb957d-f727-4a8c-a085-889aeb439175"
+    },
+    {
+        "codeCommune":  "07220201",
+        "codeArrondissement":  "072202",
+        "name":  "NDIEYENE SIRAKH",
+        "id":  "fda8e6dc-557f-45cc-adf4-d5d09109377c",
+        "arrondissementId":  "641a6d3e-99e3-45fe-b401-6f309eb2650d"
+    },
+    {
+        "codeCommune":  "07220203",
+        "codeArrondissement":  "072202",
+        "name":  "THIENABA",
+        "id":  "cff80ee3-5794-4825-959a-867c4fd6acbb",
+        "arrondissementId":  "641a6d3e-99e3-45fe-b401-6f309eb2650d"
+    },
+    {
+        "codeCommune":  "07220204",
+        "codeArrondissement":  "072202",
+        "name":  "TOUBA TOUL",
+        "id":  "d0b42dcf-ae5e-4ea5-8eb9-0b0852c0fa2c",
+        "arrondissementId":  "641a6d3e-99e3-45fe-b401-6f309eb2650d"
+    },
+    {
+        "codeCommune":  "07220202",
+        "codeArrondissement":  "072202",
+        "name":  "NGOUDIANE",
+        "id":  "f156bebe-f893-49e2-991b-964f766ae703",
+        "arrondissementId":  "641a6d3e-99e3-45fe-b401-6f309eb2650d"
+    },
+    {
+        "codeCommune":  "07230111",
+        "codeArrondissement":  "072301",
+        "name":  "THIES NORD",
+        "id":  "4930ce58-e90e-4c6b-99b5-bbbf0b89463c",
+        "arrondissementId":  "baec1527-0548-4628-a991-b12c46a84912"
+    },
+    {
+        "codeCommune":  "07230122",
+        "codeArrondissement":  "072301",
+        "name":  "THIES OUEST",
+        "id":  "301e2efb-3ad3-4720-9d58-3404aa17a8a6",
+        "arrondissementId":  "baec1527-0548-4628-a991-b12c46a84912"
+    },
+    {
+        "codeCommune":  "07230121",
+        "codeArrondissement":  "072301",
+        "name":  "THIES EST",
+        "id":  "a310d539-932c-482c-a4b0-4cf30c761169",
+        "arrondissementId":  "baec1527-0548-4628-a991-b12c46a84912"
+    },
+    {
+        "codeCommune":  "07230111",
+        "codeArrondissement":  "072301",
+        "name":  "THIES NORD",
+        "id":  "59e4363b-a636-4f02-8943-9bdfc61eed55",
+        "arrondissementId":  "9654d003-a4bd-477b-834c-dd66c637f7f7"
+    },
+    {
+        "codeCommune":  "07230122",
+        "codeArrondissement":  "072301",
+        "name":  "THIES OUEST",
+        "id":  "922a71b4-9135-4caa-b885-584c06fdafba",
+        "arrondissementId":  "9654d003-a4bd-477b-834c-dd66c637f7f7"
+    },
+    {
+        "codeCommune":  "07230121",
+        "codeArrondissement":  "072301",
+        "name":  "THIES EST",
+        "id":  "ea975b4c-455d-4de5-a095-0230d230a49b",
+        "arrondissementId":  "9654d003-a4bd-477b-834c-dd66c637f7f7"
+    },
+    {
+        "codeCommune":  "07320104",
+        "codeArrondissement":  "073201",
+        "name":  "MBORO",
+        "id":  "b7d1c5b9-96cd-4be2-b53e-55ddf17d3adf",
+        "arrondissementId":  "eba25401-8533-4aa8-a539-9b17ba54de2d"
+    },
+    {
+        "codeCommune":  "07320102",
+        "codeArrondissement":  "073201",
+        "name":  "TAIBA NDIAYE",
+        "id":  "49e92ded-abcc-4110-a6e9-b832c0c5a3f4",
+        "arrondissementId":  "eba25401-8533-4aa8-a539-9b17ba54de2d"
+    },
+    {
+        "codeCommune":  "07320101",
+        "codeArrondissement":  "073201",
+        "name":  "MEOUANE",
+        "id":  "8f6f81f7-d03a-4a93-949f-c9599367d44b",
+        "arrondissementId":  "eba25401-8533-4aa8-a539-9b17ba54de2d"
+    },
+    {
+        "codeCommune":  "07320103",
+        "codeArrondissement":  "073201",
+        "name":  "DAROU KHOUDOSS",
+        "id":  "9ee305fb-748f-4955-97fd-20e126bca6f5",
+        "arrondissementId":  "eba25401-8533-4aa8-a539-9b17ba54de2d"
+    },
+    {
+        "codeCommune":  "07320201",
+        "codeArrondissement":  "073202",
+        "name":  "KOUL",
+        "id":  "9a82137a-a0f7-4d0c-a243-36e2b6ba01e8",
+        "arrondissementId":  "04c7e69e-c24b-4d57-94d7-69d3d4d5db63"
+    },
+    {
+        "codeCommune":  "07320203",
+        "codeArrondissement":  "073202",
+        "name":  "PEKESSE",
+        "id":  "b08147f9-197b-4992-beb0-3b9088d9bb4e",
+        "arrondissementId":  "04c7e69e-c24b-4d57-94d7-69d3d4d5db63"
+    },
+    {
+        "codeCommune":  "07320202",
+        "codeArrondissement":  "073202",
+        "name":  "MERINA DAKHAR",
+        "id":  "bb2694cf-f0a2-4423-9dc6-4098bc96d470",
+        "arrondissementId":  "04c7e69e-c24b-4d57-94d7-69d3d4d5db63"
+    },
+    {
+        "codeCommune":  "07320304",
+        "codeArrondissement":  "073203",
+        "name":  "THILMAKHA",
+        "id":  "dd15ec77-1246-481d-bca1-3547d0569eff",
+        "arrondissementId":  "4c9ac406-0f0d-4687-8cde-37172d9f39e2"
+    },
+    {
+        "codeCommune":  "07320301",
+        "codeArrondissement":  "073203",
+        "name":  "MBAYENE",
+        "id":  "f8cdeb91-31e0-4493-a619-52fd9d7ae43a",
+        "arrondissementId":  "4c9ac406-0f0d-4687-8cde-37172d9f39e2"
+    },
+    {
+        "codeCommune":  "07320302",
+        "codeArrondissement":  "073203",
+        "name":  "NGANDIOUF",
+        "id":  "d68021c9-c8ba-4557-9e8e-3dac08dbecc3",
+        "arrondissementId":  "4c9ac406-0f0d-4687-8cde-37172d9f39e2"
+    },
+    {
+        "codeCommune":  "07320303",
+        "codeArrondissement":  "073203",
+        "name":  "NIAKHENE",
+        "id":  "367f509e-46da-4feb-aaec-5c825a543ffa",
+        "arrondissementId":  "4c9ac406-0f0d-4687-8cde-37172d9f39e2"
+    },
+    {
+        "codeCommune":  "07320401",
+        "codeArrondissement":  "073204",
+        "name":  "CHERIF LO",
+        "id":  "fb3b48e2-4114-4f0f-82ca-5c46ff8dfaa2",
+        "arrondissementId":  "3a692427-cc24-4f8b-ac23-5b19575a2699"
+    },
+    {
+        "codeCommune":  "07320405",
+        "codeArrondissement":  "073204",
+        "name":  "PAMBAL",
+        "id":  "d3ad7a2f-a01c-41a7-8146-e2ae6f6df795",
+        "arrondissementId":  "3a692427-cc24-4f8b-ac23-5b19575a2699"
+    },
+    {
+        "codeCommune":  "07320403",
+        "codeArrondissement":  "073204",
+        "name":  "NOTTO GOUYE DIAMA",
+        "id":  "41854f65-7013-4527-91d6-c80cf6e419c1",
+        "arrondissementId":  "3a692427-cc24-4f8b-ac23-5b19575a2699"
+    },
+    {
+        "codeCommune":  "07320402",
+        "codeArrondissement":  "073204",
+        "name":  "MONT ROLLAND",
+        "id":  "fa9b47ee-302d-4206-89cf-b7b204165d09",
+        "arrondissementId":  "3a692427-cc24-4f8b-ac23-5b19575a2699"
+    },
+    {
+        "codeCommune":  "07320404",
+        "codeArrondissement":  "073204",
+        "name":  "PIRE GOUREYE",
+        "id":  "1c985aa0-84c9-4208-aa27-26901becaf79",
+        "arrondissementId":  "3a692427-cc24-4f8b-ac23-5b19575a2699"
+    },
+    {
+        "codeCommune":  "07120101",
+        "codeArrondissement":  "071201",
+        "name":  "FISSEL",
+        "id":  "819d6ff3-4115-4bce-9e67-95e0adc7658f",
+        "arrondissementId":  "74f00353-fc5a-4048-a06e-aa6e622c5f1e"
+    },
+    {
+        "codeCommune":  "07120102",
+        "codeArrondissement":  "071201",
+        "name":  "NDIAGANIAO",
+        "id":  "1af35769-dc36-4774-82a0-21ec7f8dc86b",
+        "arrondissementId":  "74f00353-fc5a-4048-a06e-aa6e622c5f1e"
+    },
+    {
+        "codeCommune":  "07120201",
+        "codeArrondissement":  "071202",
+        "name":  "NGUENIENE",
+        "id":  "331b38f5-8329-4c33-9da1-3b6f09d20d4c",
+        "arrondissementId":  "24f44bb7-c63b-46a4-8da3-e752c1b43ead"
+    },
+    {
+        "codeCommune":  "07120202",
+        "codeArrondissement":  "071202",
+        "name":  "SANDIARA",
+        "id":  "b4cc58ce-3afb-4c5b-82bb-1f2b46e43d77",
+        "arrondissementId":  "24f44bb7-c63b-46a4-8da3-e752c1b43ead"
+    },
+    {
+        "codeCommune":  "07120203",
+        "codeArrondissement":  "071202",
+        "name":  "SESSENE",
+        "id":  "c17295e4-e11b-4cb5-88e0-748acfa6ae90",
+        "arrondissementId":  "24f44bb7-c63b-46a4-8da3-e752c1b43ead"
+    },
+    {
+        "codeCommune":  "07120204",
+        "codeArrondissement":  "071202",
+        "name":  "THIADIAYE",
+        "id":  "7a3521d7-c1ee-4917-a24d-6a640eff1418",
+        "arrondissementId":  "24f44bb7-c63b-46a4-8da3-e752c1b43ead"
+    },
+    {
+        "codeCommune":  "07120304",
+        "codeArrondissement":  "071203",
+        "name":  "NGUEKOKH",
+        "id":  "965296f2-11f0-4f32-a850-bd7319f86265",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120301",
+        "codeArrondissement":  "071203",
+        "name":  "MALICOUNDA",
+        "id":  "e31ac736-98a6-4ef3-9454-ff73cf6dd7a8",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120303",
+        "codeArrondissement":  "071203",
+        "name":  "SINDIA",
+        "id":  "75b56935-eddc-4e4d-b7a4-041d2e82885e",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120302",
+        "codeArrondissement":  "071203",
+        "name":  "DIASS",
+        "id":  "df232e23-00f8-45eb-b8c0-0be2471a73d7",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120307",
+        "codeArrondissement":  "071203",
+        "name":  "SALY PORTUDAL",
+        "id":  "d20f0834-fe36-4f55-a7e1-f297961525e6",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120308",
+        "codeArrondissement":  "071203",
+        "name":  "SOMONE",
+        "id":  "9e1a6152-c525-44fa-9253-717f5f24c669",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120305",
+        "codeArrondissement":  "071203",
+        "name":  "NGAPAROU",
+        "id":  "e77f3bd2-06c2-4b0e-9f17-a87300f24a3e",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "07120306",
+        "codeArrondissement":  "071203",
+        "name":  "POPENGUINE",
+        "id":  "726b57fb-fc43-497a-a21c-7dc521152027",
+        "arrondissementId":  "c0cc323e-8663-4afd-97d7-35bfedb48468"
+    },
+    {
+        "codeCommune":  "08120105",
+        "codeArrondissement":  "081201",
+        "name":  "SAM YABAL",
+        "id":  "139b1483-75e5-4595-82ff-5d66e18b8d09",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120101",
+        "codeArrondissement":  "081201",
+        "name":  "DAROU MARNANE",
+        "id":  "d435be03-dd8a-4ba5-ae69-96a3d762a312",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120104",
+        "codeArrondissement":  "081201",
+        "name":  "NDOYENE",
+        "id":  "bc171aa4-e016-4d8f-b91c-64ba9dcfe3fc",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120102",
+        "codeArrondissement":  "081201",
+        "name":  "DAROU MOUSTY",
+        "id":  "54c8a743-1944-4900-bde5-5960f91edfc0",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120106",
+        "codeArrondissement":  "081201",
+        "name":  "TOUBA MERINA",
+        "id":  "7d7ce51a-88ec-4437-9dc1-5a887aba9faf",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120103",
+        "codeArrondissement":  "081201",
+        "name":  "MBADIANE",
+        "id":  "d8dd2eec-545d-4d61-bdf5-c6c60e03ddd2",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120107",
+        "codeArrondissement":  "081201",
+        "name":  "MBACKE KADIOR",
+        "id":  "b6fe308d-a0b1-4bec-bc37-b4f3ef0dcfd4",
+        "arrondissementId":  "093bf967-8c40-4af9-a28f-0163fae7abe6"
+    },
+    {
+        "codeCommune":  "08120204",
+        "codeArrondissement":  "081202",
+        "name":  "NDANDE",
+        "id":  "b7d99ff1-5f5a-4a4a-b780-64d440c9b097",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120202",
+        "codeArrondissement":  "081202",
+        "name":  "DIOKOUL DIAWRIGNE",
+        "id":  "42f407dc-d80b-48d5-9144-3ea8681c4d30",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120201",
+        "codeArrondissement":  "081202",
+        "name":  "BADEGNE OUOLOF",
+        "id":  "7a0d21d8-b3a3-485e-9f07-157bf131ffa0",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120205",
+        "codeArrondissement":  "081202",
+        "name":  "THIEPPE",
+        "id":  "187d8bf9-2c04-4517-9b33-203ed2df20e1",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120203",
+        "codeArrondissement":  "081202",
+        "name":  "KAB GAYE",
+        "id":  "c0580ff6-6686-44cc-9ee7-97871c83c462",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120206",
+        "codeArrondissement":  "081202",
+        "name":  "GUEOUL",
+        "id":  "cd017480-cb0e-4f88-8ffd-8e39c07a0cae",
+        "arrondissementId":  "2fdcdffd-c23f-40ea-8587-78fdcd2bfbc6"
+    },
+    {
+        "codeCommune":  "08120302",
+        "codeArrondissement":  "081203",
+        "name":  "LORO",
+        "id":  "0c8cb5f6-3870-4655-a571-95aaabc7b282",
+        "arrondissementId":  "1739786c-f216-4395-9710-21c5def65a75"
+    },
+    {
+        "codeCommune":  "08120304",
+        "codeArrondissement":  "081203",
+        "name":  "THIOLOM FALL",
+        "id":  "9c228bb3-9c95-47a0-a025-a88acdf68a99",
+        "arrondissementId":  "1739786c-f216-4395-9710-21c5def65a75"
+    },
+    {
+        "codeCommune":  "08120305",
+        "codeArrondissement":  "081203",
+        "name":  "NGOURANE OUOLOF",
+        "id":  "cd5f80d2-e0a7-41b9-9a7b-abbf1db7f9d2",
+        "arrondissementId":  "1739786c-f216-4395-9710-21c5def65a75"
+    },
+    {
+        "codeCommune":  "08120301",
+        "codeArrondissement":  "081203",
+        "name":  "KANENE NDIOB",
+        "id":  "b1fb708f-717c-4850-a909-04b27a6516c0",
+        "arrondissementId":  "1739786c-f216-4395-9710-21c5def65a75"
+    },
+    {
+        "codeCommune":  "08120303",
+        "codeArrondissement":  "081203",
+        "name":  "SAGATTA GUETH",
+        "id":  "8bede72d-e253-468a-b49e-90b5718080ab",
+        "arrondissementId":  "1739786c-f216-4395-9710-21c5def65a75"
+    },
+    {
+        "codeCommune":  "08320105",
+        "codeArrondissement":  "083201",
+        "name":  "NDIAGNE",
+        "id":  "970bf465-dbd3-4400-abc6-2f53d6b36b64",
+        "arrondissementId":  "d68ad017-881d-42d5-b34f-871dbcdaca57"
+    },
+    {
+        "codeCommune":  "08320101",
+        "codeArrondissement":  "083201",
+        "name":  "COKI",
+        "id":  "e471dfe3-806a-4544-ba36-886cbb4b4867",
+        "arrondissementId":  "d68ad017-881d-42d5-b34f-871dbcdaca57"
+    },
+    {
+        "codeCommune":  "08320104",
+        "codeArrondissement":  "083201",
+        "name":  "GUET ARDO",
+        "id":  "4a5309dc-8068-44f2-909f-ab3b18a5939d",
+        "arrondissementId":  "d68ad017-881d-42d5-b34f-871dbcdaca57"
+    },
+    {
+        "codeCommune":  "08320103",
+        "codeArrondissement":  "083201",
+        "name":  "THIAMENE CAYOR",
+        "id":  "b8e58c3a-c1b8-4d1f-88fb-3c9d60c553ec",
+        "arrondissementId":  "d68ad017-881d-42d5-b34f-871dbcdaca57"
+    },
+    {
+        "codeCommune":  "08320102",
+        "codeArrondissement":  "083201",
+        "name":  "PETE OUARACK",
+        "id":  "29fe317a-f05d-4120-bf40-d25b2b96290e",
+        "arrondissementId":  "d68ad017-881d-42d5-b34f-871dbcdaca57"
+    },
+    {
+        "codeCommune":  "08320203",
+        "codeArrondissement":  "083202",
+        "name":  "NGUER MALAL",
+        "id":  "b42bdd9b-316b-4307-87f4-e112e4b1ff21",
+        "arrondissementId":  "5aaefe85-b8f3-41f8-9c75-981d83d4d6db"
+    },
+    {
+        "codeCommune":  "08320204",
+        "codeArrondissement":  "083202",
+        "name":  "SYER",
+        "id":  "01e31f59-a097-4ac1-8dbe-f956d31d70cc",
+        "arrondissementId":  "5aaefe85-b8f3-41f8-9c75-981d83d4d6db"
+    },
+    {
+        "codeCommune":  "08320202",
+        "codeArrondissement":  "083202",
+        "name":  "KEUR MOMAR SARR",
+        "id":  "43b8e5ec-081c-491c-ac0c-f96e95e5f654",
+        "arrondissementId":  "5aaefe85-b8f3-41f8-9c75-981d83d4d6db"
+    },
+    {
+        "codeCommune":  "08320201",
+        "codeArrondissement":  "083202",
+        "name":  "GANDE",
+        "id":  "ee826ea6-ae88-4d6d-9c33-0647618d3759",
+        "arrondissementId":  "5aaefe85-b8f3-41f8-9c75-981d83d4d6db"
+    },
+    {
+        "codeCommune":  "08320303",
+        "codeArrondissement":  "083203",
+        "name":  "NGUIDILE",
+        "id":  "bd8dae37-499c-4cfa-a64a-1ceb097f54b8",
+        "arrondissementId":  "af83c286-cac9-4593-a0c4-7af5c5305d3f"
+    },
+    {
+        "codeCommune":  "08320301",
+        "codeArrondissement":  "083203",
+        "name":  "KELLE GUEYE",
+        "id":  "be0612a2-dcd7-424b-b386-2494afd3c3c6",
+        "arrondissementId":  "af83c286-cac9-4593-a0c4-7af5c5305d3f"
+    },
+    {
+        "codeCommune":  "08320304",
+        "codeArrondissement":  "083203",
+        "name":  "NIOMRE",
+        "id":  "a34a8ffe-2671-4061-8650-6af629fc9d00",
+        "arrondissementId":  "af83c286-cac9-4593-a0c4-7af5c5305d3f"
+    },
+    {
+        "codeCommune":  "08320302",
+        "codeArrondissement":  "083203",
+        "name":  "MBEDIENE",
+        "id":  "d166f77b-b282-4bb6-a1a3-d63456383e77",
+        "arrondissementId":  "af83c286-cac9-4593-a0c4-7af5c5305d3f"
+    },
+    {
+        "codeCommune":  "08320403",
+        "codeArrondissement":  "083204",
+        "name":  "SAKAL",
+        "id":  "ed509a64-0972-469c-a714-7147b1410625",
+        "arrondissementId":  "2a3c888a-fa9d-43dd-8a91-501ce28f130b"
+    },
+    {
+        "codeCommune":  "08320402",
+        "codeArrondissement":  "083204",
+        "name":  "NGUEUNE SARR",
+        "id":  "3a8a7067-9e8a-4baf-93d5-871bae785fbb",
+        "arrondissementId":  "2a3c888a-fa9d-43dd-8a91-501ce28f130b"
+    },
+    {
+        "codeCommune":  "08320401",
+        "codeArrondissement":  "083204",
+        "name":  "LEONA",
+        "id":  "63213264-daf2-4dd3-92bf-967c003b6d16",
+        "arrondissementId":  "2a3c888a-fa9d-43dd-8a91-501ce28f130b"
+    },
+    {
+        "codeCommune":  "08220101",
+        "codeArrondissement":  "082201",
+        "name":  "BARKEDJI",
+        "id":  "1d5c7b97-2657-4809-b75a-3a3280e5a790",
+        "arrondissementId":  "de1e8df6-5875-4e78-a242-dfb75456ff4a"
+    },
+    {
+        "codeCommune":  "08220104",
+        "codeArrondissement":  "082201",
+        "name":  "THIEL",
+        "id":  "59c53e6b-8837-4ded-8b03-d7df9533e74d",
+        "arrondissementId":  "de1e8df6-5875-4e78-a242-dfb75456ff4a"
+    },
+    {
+        "codeCommune":  "08220102",
+        "codeArrondissement":  "082201",
+        "name":  "GASSANE",
+        "id":  "f5d107bb-7aec-44a6-926c-ba2e9d954a05",
+        "arrondissementId":  "de1e8df6-5875-4e78-a242-dfb75456ff4a"
+    },
+    {
+        "codeCommune":  "08220103",
+        "codeArrondissement":  "082201",
+        "name":  "THIARGNY",
+        "id":  "18bed815-25e5-4fea-bf0d-a11c9ec7d615",
+        "arrondissementId":  "de1e8df6-5875-4e78-a242-dfb75456ff4a"
+    },
+    {
+        "codeCommune":  "08220202",
+        "codeArrondissement":  "082202",
+        "name":  "LABGAR",
+        "id":  "f90ca0a8-f22e-4ff0-b5d0-f4e850cfc85f",
+        "arrondissementId":  "aa46998d-9d92-4b09-a146-d1b432099715"
+    },
+    {
+        "codeCommune":  "08220201",
+        "codeArrondissement":  "082202",
+        "name":  "DODJI",
+        "id":  "c80a98dd-282e-4fc0-bad5-ae9d2d0b379f",
+        "arrondissementId":  "aa46998d-9d92-4b09-a146-d1b432099715"
+    },
+    {
+        "codeCommune":  "08220203",
+        "codeArrondissement":  "082202",
+        "name":  "OUARKHOKH",
+        "id":  "1946bada-fdac-4369-b02f-91323ea803f6",
+        "arrondissementId":  "aa46998d-9d92-4b09-a146-d1b432099715"
+    },
+    {
+        "codeCommune":  "08220403",
+        "codeArrondissement":  "082204",
+        "name":  "SAGATTA DJOLOF",
+        "id":  "0c316b17-8da1-4773-8329-8d2e180a361f",
+        "arrondissementId":  "feeaa8a4-0e72-47b7-b08e-084fdd81e3fb"
+    },
+    {
+        "codeCommune":  "08220405",
+        "codeArrondissement":  "082204",
+        "name":  "AFFE DJOLOF",
+        "id":  "3a1e4e5f-1a9e-40db-8881-269c0648e621",
+        "arrondissementId":  "feeaa8a4-0e72-47b7-b08e-084fdd81e3fb"
+    },
+    {
+        "codeCommune":  "08220402",
+        "codeArrondissement":  "082204",
+        "name":  "DEALI",
+        "id":  "a33d5e9d-1bc9-4357-8741-a4f548a65bf6",
+        "arrondissementId":  "feeaa8a4-0e72-47b7-b08e-084fdd81e3fb"
+    },
+    {
+        "codeCommune":  "08220401",
+        "codeArrondissement":  "082204",
+        "name":  "BOULAL",
+        "id":  "a2434da2-132b-4775-bd1f-66ffea09d87e",
+        "arrondissementId":  "feeaa8a4-0e72-47b7-b08e-084fdd81e3fb"
+    },
+    {
+        "codeCommune":  "08220404",
+        "codeArrondissement":  "082204",
+        "name":  "THIAMENE DJOLOF (THIAMENE PASS)",
+        "id":  "8d6e0aba-3e70-4bf9-a60b-25fadd8c91d7",
+        "arrondissementId":  "feeaa8a4-0e72-47b7-b08e-084fdd81e3fb"
+    },
+    {
+        "codeCommune":  "08220302",
+        "codeArrondissement":  "082203",
+        "name":  "MBOULA",
+        "id":  "583b6574-7991-47a0-be9b-6bff0d66c3b4",
+        "arrondissementId":  "cdce2b35-3ba8-4501-8e26-8b2bc36b583c"
+    },
+    {
+        "codeCommune":  "08220303",
+        "codeArrondissement":  "082203",
+        "name":  "TESSEKRE FORAGE",
+        "id":  "3346934b-0a15-464e-8aed-7aad18ef1fd6",
+        "arrondissementId":  "cdce2b35-3ba8-4501-8e26-8b2bc36b583c"
+    },
+    {
+        "codeCommune":  "08220304",
+        "codeArrondissement":  "082203",
+        "name":  "YANG YANG",
+        "id":  "43141bad-1213-48dd-b062-456b587cc7bd",
+        "arrondissementId":  "cdce2b35-3ba8-4501-8e26-8b2bc36b583c"
+    },
+    {
+        "codeCommune":  "08220305",
+        "codeArrondissement":  "082203",
+        "name":  "MBEULEUKHE",
+        "id":  "c1c80ea9-3c23-43b1-afbf-47e5befe7a6d",
+        "arrondissementId":  "cdce2b35-3ba8-4501-8e26-8b2bc36b583c"
+    },
+    {
+        "codeCommune":  "08220301",
+        "codeArrondissement":  "082203",
+        "name":  "KAMB",
+        "id":  "6ad17de0-7de2-4f50-a826-440dcc486dfd",
+        "arrondissementId":  "cdce2b35-3ba8-4501-8e26-8b2bc36b583c"
+    },
+    {
+        "codeCommune":  "09120202",
+        "codeArrondissement":  "091202",
+        "name":  "LOUL SESSENE",
+        "id":  "b7dae535-9c75-4b4f-85db-9f0cf7196a03",
+        "arrondissementId":  "d294d8c8-5469-4c2a-9207-5bd58e90a784"
+    },
+    {
+        "codeCommune":  "09120204",
+        "codeArrondissement":  "091202",
+        "name":  "DJILASSE",
+        "id":  "e8f7ab7d-d252-4c1a-b0b4-546bdf8ab561",
+        "arrondissementId":  "d294d8c8-5469-4c2a-9207-5bd58e90a784"
+    },
+    {
+        "codeCommune":  "09120203",
+        "codeArrondissement":  "091202",
+        "name":  "PALMARIN FACAO",
+        "id":  "16a1823c-8661-4c61-82c7-1f05ba1f71c1",
+        "arrondissementId":  "d294d8c8-5469-4c2a-9207-5bd58e90a784"
+    },
+    {
+        "codeCommune":  "09120201",
+        "codeArrondissement":  "091202",
+        "name":  "FIMELA",
+        "id":  "ff7b6864-8fc8-412b-9771-7f3ed462ded7",
+        "arrondissementId":  "d294d8c8-5469-4c2a-9207-5bd58e90a784"
+    },
+    {
+        "codeCommune":  "09120101",
+        "codeArrondissement":  "091201",
+        "name":  "DIAOULE",
+        "id":  "b3ca7938-bb0e-4770-821c-52904635b387",
+        "arrondissementId":  "9b1112ea-99cb-4abd-af67-faab7eadd5fa"
+    },
+    {
+        "codeCommune":  "09120104",
+        "codeArrondissement":  "091201",
+        "name":  "THIARE NDIALGUI",
+        "id":  "a96baf69-7f7e-4507-9fa8-ef336bf6bd32",
+        "arrondissementId":  "9b1112ea-99cb-4abd-af67-faab7eadd5fa"
+    },
+    {
+        "codeCommune":  "09120102",
+        "codeArrondissement":  "091201",
+        "name":  "MBELACADIAO",
+        "id":  "611cef03-be22-46f6-ab08-23a0602ec378",
+        "arrondissementId":  "9b1112ea-99cb-4abd-af67-faab7eadd5fa"
+    },
+    {
+        "codeCommune":  "09120105",
+        "codeArrondissement":  "091201",
+        "name":  "DIAKHAO",
+        "id":  "495c8544-68ef-43ca-89bd-69ba791c6a9b",
+        "arrondissementId":  "9b1112ea-99cb-4abd-af67-faab7eadd5fa"
+    },
+    {
+        "codeCommune":  "09120103",
+        "codeArrondissement":  "091201",
+        "name":  "NDIOB",
+        "id":  "44bd09fa-3df6-43dc-afbe-4fe764905fdd",
+        "arrondissementId":  "9b1112ea-99cb-4abd-af67-faab7eadd5fa"
+    },
+    {
+        "codeCommune":  "09120302",
+        "codeArrondissement":  "091203",
+        "name":  "NIAKHAR",
+        "id":  "fab5a6d5-6829-4007-9cf8-d42d47078e08",
+        "arrondissementId":  "d0dfb802-d324-43af-870a-533bce34ec0c"
+    },
+    {
+        "codeCommune":  "09120301",
+        "codeArrondissement":  "091203",
+        "name":  "NGAYOKHEME",
+        "id":  "677dec68-e408-4f94-9844-187c1254ca85",
+        "arrondissementId":  "d0dfb802-d324-43af-870a-533bce34ec0c"
+    },
+    {
+        "codeCommune":  "09120403",
+        "codeArrondissement":  "091204",
+        "name":  "TATTAGUINE",
+        "id":  "f9794e0d-0c42-4c92-9b28-d92c8e5f04eb",
+        "arrondissementId":  "81a79cd1-0bd8-4d6e-9d71-eeadbfaced2a"
+    },
+    {
+        "codeCommune":  "09120402",
+        "codeArrondissement":  "091204",
+        "name":  "DIOUROUP",
+        "id":  "2da132da-8eb4-4b0e-869d-7aa6d35db981",
+        "arrondissementId":  "81a79cd1-0bd8-4d6e-9d71-eeadbfaced2a"
+    },
+    {
+        "codeCommune":  "09120401",
+        "codeArrondissement":  "091204",
+        "name":  "DIARRERE",
+        "id":  "e118d2d7-3707-4af9-85eb-b9b6dec2e8fa",
+        "arrondissementId":  "81a79cd1-0bd8-4d6e-9d71-eeadbfaced2a"
+    },
+    {
+        "codeCommune":  "09220201",
+        "codeArrondissement":  "092202",
+        "name":  "BASSOUL",
+        "id":  "c1725f94-36d3-4825-8a69-d5f27bfd71bb",
+        "arrondissementId":  "1cc1b3d2-6201-4aa2-acef-f7cee3f628d6"
+    },
+    {
+        "codeCommune":  "09220202",
+        "codeArrondissement":  "092202",
+        "name":  "DIONEWAR",
+        "id":  "5ffc9452-a01e-47e9-bc01-7d93df3bf1c5",
+        "arrondissementId":  "1cc1b3d2-6201-4aa2-acef-f7cee3f628d6"
+    },
+    {
+        "codeCommune":  "09220203",
+        "codeArrondissement":  "092202",
+        "name":  "DJIRNDA",
+        "id":  "93fac429-04f9-4cac-825f-73826e660e1b",
+        "arrondissementId":  "1cc1b3d2-6201-4aa2-acef-f7cee3f628d6"
+    },
+    {
+        "codeCommune":  "09220301",
+        "codeArrondissement":  "092203",
+        "name":  "KEUR SALOUM DIANE",
+        "id":  "b632015b-b625-4f44-810f-f88c7bf8cc52",
+        "arrondissementId":  "889f99b9-2d7c-4294-a7fe-c0d25adfc145"
+    },
+    {
+        "codeCommune":  "09220303",
+        "codeArrondissement":  "092203",
+        "name":  "NIORO ALASSANE TALL",
+        "id":  "9c7b578d-fd1d-4e12-9107-fba04a7a1857",
+        "arrondissementId":  "889f99b9-2d7c-4294-a7fe-c0d25adfc145"
+    },
+    {
+        "codeCommune":  "09220304",
+        "codeArrondissement":  "092203",
+        "name":  "TOUBACOUTA",
+        "id":  "d840ae95-02a8-4425-862f-ba9e69fc056e",
+        "arrondissementId":  "889f99b9-2d7c-4294-a7fe-c0d25adfc145"
+    },
+    {
+        "codeCommune":  "09220305",
+        "codeArrondissement":  "092203",
+        "name":  "KARANG POSTE",
+        "id":  "2ce0f0cb-5b1f-4866-a9ff-13d692c5d93d",
+        "arrondissementId":  "889f99b9-2d7c-4294-a7fe-c0d25adfc145"
+    },
+    {
+        "codeCommune":  "09220302",
+        "codeArrondissement":  "092203",
+        "name":  "KEUR SAMBA GUEYE",
+        "id":  "0d364d34-57fb-4894-b28e-ef1e487ad048",
+        "arrondissementId":  "889f99b9-2d7c-4294-a7fe-c0d25adfc145"
+    },
+    {
+        "codeCommune":  "09220102",
+        "codeArrondissement":  "092201",
+        "name":  "DIOSSONG",
+        "id":  "26b3a350-6b6f-4914-8a01-2f4335667435",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220107",
+        "codeArrondissement":  "092201",
+        "name":  "SOUM",
+        "id":  "8cbb0649-bf38-417e-b268-f820042040d6",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220105",
+        "codeArrondissement":  "092201",
+        "name":  "NIASSENE",
+        "id":  "45edc75f-7a2f-4994-b8dd-18e1c0b231eb",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220104",
+        "codeArrondissement":  "092201",
+        "name":  "MBAM",
+        "id":  "ab8e1863-fa91-4e7f-b234-98da294118de",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220103",
+        "codeArrondissement":  "092201",
+        "name":  "DIAGANE BARKA",
+        "id":  "f63c6205-2f9c-4e70-a21a-6fa900558377",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220101",
+        "codeArrondissement":  "092201",
+        "name":  "DJILOR",
+        "id":  "0ad42b60-f8af-4e7a-953b-6d996247f78c",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09220106",
+        "codeArrondissement":  "092201",
+        "name":  "PASSY",
+        "id":  "a6c894b2-086c-465e-ab6f-858b6287b253",
+        "arrondissementId":  "0a523b69-2392-4964-9e30-2c57dbf5ce3a"
+    },
+    {
+        "codeCommune":  "09320101",
+        "codeArrondissement":  "093201",
+        "name":  "COLOBANE",
+        "id":  "c194be3e-8b0c-46ed-8c82-5ccb34c6694a",
+        "arrondissementId":  "23b93b20-2bcc-43e8-8949-5c00f28bb324"
+    },
+    {
+        "codeCommune":  "09320102",
+        "codeArrondissement":  "093201",
+        "name":  "MBAR",
+        "id":  "1ea1ef42-2b1c-48cc-9a6f-3c03d67a77c5",
+        "arrondissementId":  "23b93b20-2bcc-43e8-8949-5c00f28bb324"
+    },
+    {
+        "codeCommune":  "09320202",
+        "codeArrondissement":  "093202",
+        "name":  "OUADIOUR",
+        "id":  "67d73a2a-c892-447a-b0b3-6d3d0855df6b",
+        "arrondissementId":  "3bcd80e2-9d88-4836-9439-514eb734b5b7"
+    },
+    {
+        "codeCommune":  "09320201",
+        "codeArrondissement":  "093202",
+        "name":  "NDIENE LAGANE",
+        "id":  "59be174a-aa82-4436-b5dd-abf8a82ef96c",
+        "arrondissementId":  "3bcd80e2-9d88-4836-9439-514eb734b5b7"
+    },
+    {
+        "codeCommune":  "09320203",
+        "codeArrondissement":  "093202",
+        "name":  "PATAR LIA",
+        "id":  "544669da-2290-439c-aa1c-e316fe7fc984",
+        "arrondissementId":  "3bcd80e2-9d88-4836-9439-514eb734b5b7"
+    },
+    {
+        "codeCommune":  "10220104",
+        "codeArrondissement":  "102201",
+        "name":  "SINTHIANG KOUNDARA",
+        "id":  "4fd7684b-701d-4da3-904a-b0f6c6955e7c",
+        "arrondissementId":  "cba1a9de-53a6-4a46-8b3b-2c3c536ee2d0"
+    },
+    {
+        "codeCommune":  "10220101",
+        "codeArrondissement":  "102201",
+        "name":  "BONCONTO",
+        "id":  "e07eb851-5b05-4549-bd89-7f080ca71a0c",
+        "arrondissementId":  "cba1a9de-53a6-4a46-8b3b-2c3c536ee2d0"
+    },
+    {
+        "codeCommune":  "10220102",
+        "codeArrondissement":  "102201",
+        "name":  "LINKERING",
+        "id":  "4b591711-4114-45ae-a8a5-851af0dfb37e",
+        "arrondissementId":  "cba1a9de-53a6-4a46-8b3b-2c3c536ee2d0"
+    },
+    {
+        "codeCommune":  "10220201",
+        "codeArrondissement":  "102202",
+        "name":  "OUASSADOU",
+        "id":  "1ba329af-6fba-4415-8adf-ff9134386780",
+        "arrondissementId":  "b28e7c9e-62b3-46c8-89ec-60047777495c"
+    },
+    {
+        "codeCommune":  "10220202",
+        "codeArrondissement":  "102202",
+        "name":  "PAROUMBA",
+        "id":  "8ba0f0a2-4842-4f3f-b383-3fce93ccf64a",
+        "arrondissementId":  "b28e7c9e-62b3-46c8-89ec-60047777495c"
+    },
+    {
+        "codeCommune":  "10220203",
+        "codeArrondissement":  "102202",
+        "name":  "PAKOUR",
+        "id":  "a93efbaf-f5bd-4b47-94f8-6089aa927bdf",
+        "arrondissementId":  "b28e7c9e-62b3-46c8-89ec-60047777495c"
+    },
+    {
+        "codeCommune":  "10220302",
+        "codeArrondissement":  "102203",
+        "name":  "SARE COLY SALLE",
+        "id":  "f30f0f14-f748-45a8-9608-9983d8092820",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10220301",
+        "codeArrondissement":  "102203",
+        "name":  "KANDIA",
+        "id":  "70b6423d-97e6-4c4a-ba99-d569c61b3c0b",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10220303",
+        "codeArrondissement":  "102203",
+        "name":  "NEMATABA",
+        "id":  "f3b817bb-8241-4772-b1af-0ce1256aa273",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10220304",
+        "codeArrondissement":  "102203",
+        "name":  "KANDIAYE",
+        "id":  "ccf02f6f-ef8c-4766-80fa-ab288d5d99d5",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10220305",
+        "codeArrondissement":  "102203",
+        "name":  "DIAOBE KABENDOU",
+        "id":  "7a724c5b-8322-4531-9293-315eb7836a57",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10220306",
+        "codeArrondissement":  "102203",
+        "name":  "KOUNKANE",
+        "id":  "097205c9-9c9a-4df5-8b72-e95e723174fa",
+        "arrondissementId":  "6f68d1d0-a57a-405d-bf96-c21831a10e63"
+    },
+    {
+        "codeCommune":  "10120103",
+        "codeArrondissement":  "101201",
+        "name":  "TANKANTO ESCALE",
+        "id":  "7a31903e-6cb4-46ad-aa04-482354b92b54",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120104",
+        "codeArrondissement":  "101201",
+        "name":  "GUIRO YERO BOCAR",
+        "id":  "d895146e-119d-482e-b96a-9299b77888d9",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120106",
+        "codeArrondissement":  "101201",
+        "name":  "SARE YOBA DIEGA",
+        "id":  "90188c89-af04-46f8-abc9-ad149402043a",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120101",
+        "codeArrondissement":  "101201",
+        "name":  "DIOULACOLON",
+        "id":  "489caf1b-5738-42e2-bf7b-054b543a6e7f",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120105",
+        "codeArrondissement":  "101201",
+        "name":  "SALIKEGNE",
+        "id":  "22c6e517-8021-4add-854c-cec66513648e",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120102",
+        "codeArrondissement":  "101201",
+        "name":  "MEDINA EL HADJI",
+        "id":  "7724e607-3f7c-47e1-9120-aa03aa9b9c24",
+        "arrondissementId":  "f10a337c-aace-42fe-b85b-8753cf71dfa1"
+    },
+    {
+        "codeCommune":  "10120206",
+        "codeArrondissement":  "101202",
+        "name":  "DABO",
+        "id":  "9b9d50d2-0ad5-448a-b87d-3677c8e89cc6",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120205",
+        "codeArrondissement":  "101202",
+        "name":  "MEDINA CHERIF",
+        "id":  "fbe3cce1-497f-4fac-aefa-3db8862f2535",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120202",
+        "codeArrondissement":  "101202",
+        "name":  "COUMBACARA",
+        "id":  "83349303-59d3-4b57-b149-96e9d4336fb7",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120201",
+        "codeArrondissement":  "101202",
+        "name":  "BAGADADJI",
+        "id":  "c010b7db-91e0-4593-9da2-55a175507edc",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120203",
+        "codeArrondissement":  "101202",
+        "name":  "MAMPATIM",
+        "id":  "1175fc88-5dcd-46aa-bb8f-4c27302a40d4",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120204",
+        "codeArrondissement":  "101202",
+        "name":  "DIALAMBERE",
+        "id":  "c0275221-4bfb-4b97-9e90-1435880ea853",
+        "arrondissementId":  "8e8d013d-03d7-4376-89c2-89282af14926"
+    },
+    {
+        "codeCommune":  "10120301",
+        "codeArrondissement":  "101203",
+        "name":  "SARE BIDJI",
+        "id":  "7f02f323-53df-4855-91fe-68c80526db3e",
+        "arrondissementId":  "7f995a89-9f3d-437c-9593-923909de3399"
+    },
+    {
+        "codeCommune":  "10120302",
+        "codeArrondissement":  "101203",
+        "name":  "THIETTY",
+        "id":  "514ce1fa-b341-4d1a-8a2e-8df722db5331",
+        "arrondissementId":  "7f995a89-9f3d-437c-9593-923909de3399"
+    },
+    {
+        "codeCommune":  "10320101",
+        "codeArrondissement":  "103201",
+        "name":  "FAFACOUROU",
+        "id":  "2d3aec44-964d-4aa2-a116-c2890d11bb98",
+        "arrondissementId":  "c7c97e3b-3b7f-4ff6-8798-afe743c8992b"
+    },
+    {
+        "codeCommune":  "10320102",
+        "codeArrondissement":  "103201",
+        "name":  "BADION",
+        "id":  "b7770c17-8e19-440a-add6-35f46bcf0f27",
+        "arrondissementId":  "c7c97e3b-3b7f-4ff6-8798-afe743c8992b"
+    },
+    {
+        "codeCommune":  "10320303",
+        "codeArrondissement":  "103203",
+        "name":  "NIAMING",
+        "id":  "3c5fe37e-5cfd-46d7-93d6-40b5ea01ac2c",
+        "arrondissementId":  "9981ffdb-bf78-42ba-b93b-dd4bb2c25843"
+    },
+    {
+        "codeCommune":  "10320302",
+        "codeArrondissement":  "103203",
+        "name":  "KEREWANE",
+        "id":  "d02b9f12-ebbe-4bff-895b-543b61c17dac",
+        "arrondissementId":  "9981ffdb-bf78-42ba-b93b-dd4bb2c25843"
+    },
+    {
+        "codeCommune":  "10320304",
+        "codeArrondissement":  "103203",
+        "name":  "PATA",
+        "id":  "98c5f3b3-d319-4170-9e76-d7bf8a4aeea4",
+        "arrondissementId":  "9981ffdb-bf78-42ba-b93b-dd4bb2c25843"
+    },
+    {
+        "codeCommune":  "10320202",
+        "codeArrondissement":  "103202",
+        "name":  "BIGNARABE",
+        "id":  "7834c418-64a3-4208-89a8-df16dd202243",
+        "arrondissementId":  "05ccdc03-84d2-46cd-ad41-f53de7b55d63"
+    },
+    {
+        "codeCommune":  "10320204",
+        "codeArrondissement":  "103202",
+        "name":  "KOULINTO",
+        "id":  "76da4433-9343-48ec-a03b-2a791bfa7de1",
+        "arrondissementId":  "05ccdc03-84d2-46cd-ad41-f53de7b55d63"
+    },
+    {
+        "codeCommune":  "10320201",
+        "codeArrondissement":  "103202",
+        "name":  "NDORNA",
+        "id":  "78a84f3b-70af-440b-9fd2-6f1c8c18d7e1",
+        "arrondissementId":  "05ccdc03-84d2-46cd-ad41-f53de7b55d63"
+    },
+    {
+        "codeCommune":  "10320203",
+        "codeArrondissement":  "103202",
+        "name":  "BOUROUCO BIRANE CISSE",
+        "id":  "d91871d8-8357-4cb0-97dd-7dc053821fbe",
+        "arrondissementId":  "05ccdc03-84d2-46cd-ad41-f53de7b55d63"
+    },
+    {
+        "codeCommune":  "11120101",
+        "codeArrondissement":  "111201",
+        "name":  "AGNAM CIVOL",
+        "id":  "95b6f6b9-f3a0-498b-86c2-0c63fc328061",
+        "arrondissementId":  "ee8a2417-2fab-4a19-9da8-00c381aca77b"
+    },
+    {
+        "codeCommune":  "11120105",
+        "codeArrondissement":  "111201",
+        "name":  "THILOGNE",
+        "id":  "45e57ac6-834c-4df4-85ed-43c1cf235d6e",
+        "arrondissementId":  "ee8a2417-2fab-4a19-9da8-00c381aca77b"
+    },
+    {
+        "codeCommune":  "11120103",
+        "codeArrondissement":  "111201",
+        "name":  "DABIA OBEDJI",
+        "id":  "cdc9c1a5-9253-4d1b-a0a6-7096908f269a",
+        "arrondissementId":  "ee8a2417-2fab-4a19-9da8-00c381aca77b"
+    },
+    {
+        "codeCommune":  "11120104",
+        "codeArrondissement":  "111201",
+        "name":  "NGUIDJILOGNE",
+        "id":  "cfd6c373-b935-47d4-b6e1-46960e343f5e",
+        "arrondissementId":  "ee8a2417-2fab-4a19-9da8-00c381aca77b"
+    },
+    {
+        "codeCommune":  "11120102",
+        "codeArrondissement":  "111201",
+        "name":  "OREFONDE",
+        "id":  "a91ffa53-cbbc-40e1-aa31-b37760643633",
+        "arrondissementId":  "ee8a2417-2fab-4a19-9da8-00c381aca77b"
+    },
+    {
+        "codeCommune":  "11120203",
+        "codeArrondissement":  "111202",
+        "name":  "OGO",
+        "id":  "97a98880-7424-4dac-9353-f44996429b49",
+        "arrondissementId":  "64fde758-87bf-47b8-b041-78092601b105"
+    },
+    {
+        "codeCommune":  "11120202",
+        "codeArrondissement":  "111202",
+        "name":  "NABADJI CIVOL",
+        "id":  "97180c87-c996-4678-99e3-821147a0af04",
+        "arrondissementId":  "64fde758-87bf-47b8-b041-78092601b105"
+    },
+    {
+        "codeCommune":  "11120201",
+        "codeArrondissement":  "111202",
+        "name":  "BOKIDIAWE",
+        "id":  "9601aa6d-2ba2-4d2d-8e42-d5ddd301ba4b",
+        "arrondissementId":  "64fde758-87bf-47b8-b041-78092601b105"
+    },
+    {
+        "codeCommune":  "11320103",
+        "codeArrondissement":  "113201",
+        "name":  "HOUDALAYE",
+        "id":  "63a1402a-266c-46f0-864b-79acfe6a2fbb",
+        "arrondissementId":  "02093abf-867b-4e31-91e0-73d2ce00d5cb"
+    },
+    {
+        "codeCommune":  "11320102",
+        "codeArrondissement":  "113201",
+        "name":  "VELINGARA",
+        "id":  "7fd9d8cc-d908-4f27-9bfa-24a6999c362f",
+        "arrondissementId":  "02093abf-867b-4e31-91e0-73d2ce00d5cb"
+    },
+    {
+        "codeCommune":  "11320101",
+        "codeArrondissement":  "113201",
+        "name":  "LOUGUERE THIOLY",
+        "id":  "30a3bc5f-b455-4ffb-9010-189cd0583da2",
+        "arrondissementId":  "02093abf-867b-4e31-91e0-73d2ce00d5cb"
+    },
+    {
+        "codeCommune":  "11220103",
+        "codeArrondissement":  "112201",
+        "name":  "AOURE",
+        "id":  "5a17f51a-754d-452c-96e2-9e8252cb271a",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220102",
+        "codeArrondissement":  "112201",
+        "name":  "ORKADIERE",
+        "id":  "12dec8de-11a3-4f5e-ae56-bc53069bca41",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220104",
+        "codeArrondissement":  "112201",
+        "name":  "DEMBANCANE",
+        "id":  "b2421603-54d8-4e28-ba11-ddf79ea53944",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220101",
+        "codeArrondissement":  "112201",
+        "name":  "BOKILADJI",
+        "id":  "6d12f008-9127-42c2-a6ab-b13dac3e8e66",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220106",
+        "codeArrondissement":  "112201",
+        "name":  "WAOUNDE",
+        "id":  "75710329-d681-426d-b36e-9b5e00402321",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220105",
+        "codeArrondissement":  "112201",
+        "name":  "ODOBERE",
+        "id":  "b39a5dc6-f3fb-4163-9951-55f993dea592",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220107",
+        "codeArrondissement":  "112201",
+        "name":  "SEMME",
+        "id":  "ced021e5-a50a-45ce-bb6f-65ba9414736b",
+        "arrondissementId":  "eed1419b-5185-4181-9a5e-4f06318c2c65"
+    },
+    {
+        "codeCommune":  "11220201",
+        "codeArrondissement":  "112202",
+        "name":  "NDENDORY",
+        "id":  "68e06ed3-f11d-4fc6-b00b-eb586e31593d",
+        "arrondissementId":  "6cfdda4a-e283-4da2-b85d-e2f7f7848a75"
+    },
+    {
+        "codeCommune":  "11220202",
+        "codeArrondissement":  "112202",
+        "name":  "OURO SIDY",
+        "id":  "0396528b-79b9-4c4d-acd2-fbb4caa71129",
+        "arrondissementId":  "6cfdda4a-e283-4da2-b85d-e2f7f7848a75"
+    },
+    {
+        "codeCommune":  "11220204",
+        "codeArrondissement":  "112202",
+        "name":  "SINTHIOU BAMAMBE BANADJI",
+        "id":  "c5e0ece5-9870-4326-9f34-c8a70a5d0100",
+        "arrondissementId":  "6cfdda4a-e283-4da2-b85d-e2f7f7848a75"
+    },
+    {
+        "codeCommune":  "11220203",
+        "codeArrondissement":  "112202",
+        "name":  "HAMADY OUNARE",
+        "id":  "9da1482d-4082-4e27-ad2f-2039375b4d5c",
+        "arrondissementId":  "6cfdda4a-e283-4da2-b85d-e2f7f7848a75"
+    },
+    {
+        "codeCommune":  "12220103",
+        "codeArrondissement":  "122201",
+        "name":  "DIAMAL",
+        "id":  "7d64e16c-4aa0-4f0b-b8af-e97fcba3281f",
+        "arrondissementId":  "9a9634aa-29e7-42c9-a163-dafac6253f0d"
+    },
+    {
+        "codeCommune":  "12220102",
+        "codeArrondissement":  "122201",
+        "name":  "TOUBA MBELLA",
+        "id":  "74302c25-d38e-4972-9982-dc8e8664151d",
+        "arrondissementId":  "9a9634aa-29e7-42c9-a163-dafac6253f0d"
+    },
+    {
+        "codeCommune":  "12220101",
+        "codeArrondissement":  "122201",
+        "name":  "KEUR MBOUCKI",
+        "id":  "81c4b837-1a21-4da6-97b6-3e59ae3846c1",
+        "arrondissementId":  "9a9634aa-29e7-42c9-a163-dafac6253f0d"
+    },
+    {
+        "codeCommune":  "12220201",
+        "codeArrondissement":  "122202",
+        "name":  "MABO",
+        "id":  "ee6d7053-82ea-4054-962e-ab16eedb3279",
+        "arrondissementId":  "056deab2-cfda-4c17-85c5-2559c92771ff"
+    },
+    {
+        "codeCommune":  "12220204",
+        "codeArrondissement":  "122202",
+        "name":  "SEGRE GATTA",
+        "id":  "b7d95dc8-9262-4a35-bf2d-c3546cafe9c7",
+        "arrondissementId":  "056deab2-cfda-4c17-85c5-2559c92771ff"
+    },
+    {
+        "codeCommune":  "12220202",
+        "codeArrondissement":  "122202",
+        "name":  "NDIOGNICK",
+        "id":  "469a3cf8-c49b-46f3-87f2-3ac7716afba9",
+        "arrondissementId":  "056deab2-cfda-4c17-85c5-2559c92771ff"
+    },
+    {
+        "codeCommune":  "12220203",
+        "codeArrondissement":  "122202",
+        "name":  "MBEULEUP",
+        "id":  "62b36cae-4219-4002-8919-b5481a228920",
+        "arrondissementId":  "056deab2-cfda-4c17-85c5-2559c92771ff"
+    },
+    {
+        "codeCommune":  "12320202",
+        "codeArrondissement":  "123202",
+        "name":  "RIBOT ESCALE",
+        "id":  "6cb54480-490e-418a-85a8-9aa7f9d07035",
+        "arrondissementId":  "743f8b16-b66f-49eb-8fac-c5a4a1656dd6"
+    },
+    {
+        "codeCommune":  "12320201",
+        "codeArrondissement":  "123202",
+        "name":  "LOUR ESCALE",
+        "id":  "f2dc7f5d-725a-4a61-9450-520e39fdd2df",
+        "arrondissementId":  "743f8b16-b66f-49eb-8fac-c5a4a1656dd6"
+    },
+    {
+        "codeCommune":  "12320103",
+        "codeArrondissement":  "123201",
+        "name":  "IDA MOURIDE",
+        "id":  "7c80cc83-0729-465b-b19d-ba378be7fe6f",
+        "arrondissementId":  "3c86d807-e327-47fa-822a-d1d655f3aad0"
+    },
+    {
+        "codeCommune":  "12320102",
+        "codeArrondissement":  "123201",
+        "name":  "FASS THIEKENE",
+        "id":  "5f88f4fc-527c-477c-a18f-28f5a5b1f1bf",
+        "arrondissementId":  "3c86d807-e327-47fa-822a-d1d655f3aad0"
+    },
+    {
+        "codeCommune":  "12320101",
+        "codeArrondissement":  "123201",
+        "name":  "SALY ESCALE",
+        "id":  "728855a3-f98a-483b-9bcd-ba7582f1e322",
+        "arrondissementId":  "3c86d807-e327-47fa-822a-d1d655f3aad0"
+    },
+    {
+        "codeCommune":  "12320301",
+        "codeArrondissement":  "123203",
+        "name":  "GAINTHE PATHE",
+        "id":  "d0ced8c3-7816-427a-ae35-174ab7c844be",
+        "arrondissementId":  "55b15f8d-cc94-484e-acef-b78f9729bbca"
+    },
+    {
+        "codeCommune":  "12320302",
+        "codeArrondissement":  "123203",
+        "name":  "MAKA YOP",
+        "id":  "28471ca2-b1f6-4a9a-a911-27ea2f8c0ba4",
+        "arrondissementId":  "55b15f8d-cc94-484e-acef-b78f9729bbca"
+    },
+    {
+        "codeCommune":  "12320303",
+        "codeArrondissement":  "123203",
+        "name":  "MISSIRAH WADENE",
+        "id":  "28d2014a-9258-4df3-aae6-9f7349ee46e6",
+        "arrondissementId":  "55b15f8d-cc94-484e-acef-b78f9729bbca"
+    },
+    {
+        "codeCommune":  "12420103",
+        "codeArrondissement":  "124201",
+        "name":  "KHELCOM",
+        "id":  "4c5dfb5b-77d3-4588-9f0d-684675e4d24a",
+        "arrondissementId":  "4126f263-0c80-4f6d-831a-4996d2f049d4"
+    },
+    {
+        "codeCommune":  "12420102",
+        "codeArrondissement":  "124201",
+        "name":  "NDIOUM NGAINTH",
+        "id":  "c58f057e-964f-4333-a915-e6120df56e57",
+        "arrondissementId":  "4126f263-0c80-4f6d-831a-4996d2f049d4"
+    },
+    {
+        "codeCommune":  "12420104",
+        "codeArrondissement":  "124201",
+        "name":  "NDIOBENE SAMBA LAMA",
+        "id":  "8d9da4ce-dd8e-4427-ae9d-bc79ff832d75",
+        "arrondissementId":  "4126f263-0c80-4f6d-831a-4996d2f049d4"
+    },
+    {
+        "codeCommune":  "12420101",
+        "codeArrondissement":  "124201",
+        "name":  "DAROU MINAM II",
+        "id":  "d83f9a17-32e0-4e65-b3d8-6de6c4fc52b6",
+        "arrondissementId":  "4126f263-0c80-4f6d-831a-4996d2f049d4"
+    },
+    {
+        "codeCommune":  "12420202",
+        "codeArrondissement":  "124202",
+        "name":  "SAGNA",
+        "id":  "399fb38f-28cc-40ea-a41c-6d6818fb0268",
+        "arrondissementId":  "9562a19b-3b71-40ed-82ee-f6353bb48a95"
+    },
+    {
+        "codeCommune":  "12420201",
+        "codeArrondissement":  "124202",
+        "name":  "DIANKE SOUF",
+        "id":  "939c1019-b19e-467e-8815-a889e7c13ac6",
+        "arrondissementId":  "9562a19b-3b71-40ed-82ee-f6353bb48a95"
+    },
+    {
+        "codeCommune":  "12120205",
+        "codeArrondissement":  "121202",
+        "name":  "NGANDA",
+        "id":  "95385815-36fd-42b5-86eb-38e1be011628",
+        "arrondissementId":  "d4465998-0c6e-45dd-99d5-959661aa0a57"
+    },
+    {
+        "codeCommune":  "12120202",
+        "codeArrondissement":  "121202",
+        "name":  "KATHIOTE",
+        "id":  "bba2b05b-b6d7-4ff1-993c-6b53ff5be655",
+        "arrondissementId":  "d4465998-0c6e-45dd-99d5-959661aa0a57"
+    },
+    {
+        "codeCommune":  "12120204",
+        "codeArrondissement":  "121202",
+        "name":  "DIAMAGADIO",
+        "id":  "af455d62-7fa8-4b8e-af5e-0814cc184f72",
+        "arrondissementId":  "d4465998-0c6e-45dd-99d5-959661aa0a57"
+    },
+    {
+        "codeCommune":  "12120203",
+        "codeArrondissement":  "121202",
+        "name":  "MEDINATOUL SALAM II",
+        "id":  "34218586-b072-43f1-bbe4-7bd94d5d581f",
+        "arrondissementId":  "d4465998-0c6e-45dd-99d5-959661aa0a57"
+    },
+    {
+        "codeCommune":  "12120201",
+        "codeArrondissement":  "121202",
+        "name":  "DIOKOUL MBELBOUCK",
+        "id":  "c4da9e45-4113-42c9-af51-a81fca995cb0",
+        "arrondissementId":  "d4465998-0c6e-45dd-99d5-959661aa0a57"
+    },
+    {
+        "codeCommune":  "12120103",
+        "codeArrondissement":  "121201",
+        "name":  "KAHI",
+        "id":  "5b749f80-fea9-4a5e-bfa6-f53efdfb8890",
+        "arrondissementId":  "4744cd7d-47ef-4b6c-b493-f76693688b96"
+    },
+    {
+        "codeCommune":  "12120102",
+        "codeArrondissement":  "121201",
+        "name":  "GNIBY",
+        "id":  "de950aa1-740b-47ad-b5ef-ed178d74331f",
+        "arrondissementId":  "4744cd7d-47ef-4b6c-b493-f76693688b96"
+    },
+    {
+        "codeCommune":  "12120101",
+        "codeArrondissement":  "121201",
+        "name":  "BOULEL GOUMACK",
+        "id":  "190ce9f5-a69a-4b4b-8367-026e93418933",
+        "arrondissementId":  "4744cd7d-47ef-4b6c-b493-f76693688b96"
+    },
+    {
+        "codeCommune":  "13320102",
+        "codeArrondissement":  "133201",
+        "name":  "BEMBOU",
+        "id":  "0b4b8c14-6072-4d15-a723-193a6126d197",
+        "arrondissementId":  "78e79e87-c08d-411d-8984-fff7ea02d2db"
+    },
+    {
+        "codeCommune":  "13320101",
+        "codeArrondissement":  "133201",
+        "name":  "MEDINA BAFFE",
+        "id":  "9ca588db-fa99-47e3-a043-a0db9bac3055",
+        "arrondissementId":  "78e79e87-c08d-411d-8984-fff7ea02d2db"
+    },
+    {
+        "codeCommune":  "13320201",
+        "codeArrondissement":  "133202",
+        "name":  "KHOSSANTO",
+        "id":  "8bf56e69-2770-4e0b-97b8-07a94efadcc4",
+        "arrondissementId":  "520f057f-bc08-4031-9459-196351a3f33c"
+    },
+    {
+        "codeCommune":  "13320203",
+        "codeArrondissement":  "133202",
+        "name":  "SABODALA",
+        "id":  "eb7dc6c8-77a6-4703-8bca-c93a6a98eb0e",
+        "arrondissementId":  "520f057f-bc08-4031-9459-196351a3f33c"
+    },
+    {
+        "codeCommune":  "13320202",
+        "codeArrondissement":  "133202",
+        "name":  "MISSIRAH SIRIMANA",
+        "id":  "bd8bb2d6-705a-4190-82ce-d0147ccf185e",
+        "arrondissementId":  "520f057f-bc08-4031-9459-196351a3f33c"
+    },
+    {
+        "codeCommune":  "13120104",
+        "codeArrondissement":  "131201",
+        "name":  "NINEFECHA",
+        "id":  "6774fbce-b2cf-4c1b-a75c-033589a764dd",
+        "arrondissementId":  "0c266ebe-9eec-4080-9502-0e5952763cc5"
+    },
+    {
+        "codeCommune":  "13120101",
+        "codeArrondissement":  "131201",
+        "name":  "BANDAFASSI",
+        "id":  "9b83f3c6-1a42-4c81-8131-c659148a94a8",
+        "arrondissementId":  "0c266ebe-9eec-4080-9502-0e5952763cc5"
+    },
+    {
+        "codeCommune":  "13120102",
+        "codeArrondissement":  "131201",
+        "name":  "TOMBORONKOTO",
+        "id":  "9fc7f8fd-9f15-4e34-88a9-ae4c3bab88ec",
+        "arrondissementId":  "0c266ebe-9eec-4080-9502-0e5952763cc5"
+    },
+    {
+        "codeCommune":  "13120103",
+        "codeArrondissement":  "131201",
+        "name":  "DINDEFELLO",
+        "id":  "354a4418-d506-49fb-a94e-d66e5c1dd403",
+        "arrondissementId":  "0c266ebe-9eec-4080-9502-0e5952763cc5"
+    },
+    {
+        "codeCommune":  "13120201",
+        "codeArrondissement":  "131202",
+        "name":  "DIMBOLI",
+        "id":  "ee88c827-a18d-42fa-82f8-6191315d347d",
+        "arrondissementId":  "a4815f13-7cdd-4453-b573-154863aedf25"
+    },
+    {
+        "codeCommune":  "13120202",
+        "codeArrondissement":  "131202",
+        "name":  "FONGOLEMBI",
+        "id":  "a35eda78-6bdb-4799-8f19-dab3ad92fdb2",
+        "arrondissementId":  "a4815f13-7cdd-4453-b573-154863aedf25"
+    },
+    {
+        "codeCommune":  "13220101",
+        "codeArrondissement":  "132201",
+        "name":  "DAKATELY",
+        "id":  "16b24325-08ce-4dd2-bed4-f2f965742248",
+        "arrondissementId":  "362cc840-14f5-4ae1-bb71-f088eb7b9428"
+    },
+    {
+        "codeCommune":  "13220102",
+        "codeArrondissement":  "132201",
+        "name":  "KEVOYE",
+        "id":  "e6ee62c0-1c6c-4c0d-ae12-297b35f5a4bc",
+        "arrondissementId":  "362cc840-14f5-4ae1-bb71-f088eb7b9428"
+    },
+    {
+        "codeCommune":  "13220201",
+        "codeArrondissement":  "132202",
+        "name":  "DAR SALAM",
+        "id":  "46584428-744d-49f8-9dbf-6fb8eea0222d",
+        "arrondissementId":  "42cd89fc-d9e4-41bf-a45b-dfe9346f80e6"
+    },
+    {
+        "codeCommune":  "13220203",
+        "codeArrondissement":  "132202",
+        "name":  "OUBADJI",
+        "id":  "7e36fcdd-8855-43df-bcfa-d71fbbdd7e1d",
+        "arrondissementId":  "42cd89fc-d9e4-41bf-a45b-dfe9346f80e6"
+    },
+    {
+        "codeCommune":  "13220202",
+        "codeArrondissement":  "132202",
+        "name":  "ETHIOLO",
+        "id":  "4475df1a-2ce8-4bb3-8ce3-11d615f44abd",
+        "arrondissementId":  "42cd89fc-d9e4-41bf-a45b-dfe9346f80e6"
+    },
+    {
+        "codeCommune":  "14220105",
+        "codeArrondissement":  "142201",
+        "name":  "NDIAMACOUTA",
+        "id":  "e771a79c-e971-4733-b2f6-ba5571603ac2",
+        "arrondissementId":  "86321c7b-6d94-4186-9023-067aae39c61a"
+    },
+    {
+        "codeCommune":  "14220104",
+        "codeArrondissement":  "142201",
+        "name":  "NDIAMALATHIEL",
+        "id":  "dc66939d-64c9-4d7d-902d-9602eddcc629",
+        "arrondissementId":  "86321c7b-6d94-4186-9023-067aae39c61a"
+    },
+    {
+        "codeCommune":  "14220101",
+        "codeArrondissement":  "142201",
+        "name":  "BOGHAL",
+        "id":  "fb031a05-8ed0-4675-aec5-a9c501d4c95c",
+        "arrondissementId":  "86321c7b-6d94-4186-9023-067aae39c61a"
+    },
+    {
+        "codeCommune":  "14220103",
+        "codeArrondissement":  "142201",
+        "name":  "DJINANI",
+        "id":  "f3e3e81e-d10f-46de-b9fc-e348e3e6a68d",
+        "arrondissementId":  "86321c7b-6d94-4186-9023-067aae39c61a"
+    },
+    {
+        "codeCommune":  "14220102",
+        "codeArrondissement":  "142201",
+        "name":  "TANKON",
+        "id":  "ab8fbdee-5666-485b-88ab-a99e4c420203",
+        "arrondissementId":  "86321c7b-6d94-4186-9023-067aae39c61a"
+    },
+    {
+        "codeCommune":  "14220201",
+        "codeArrondissement":  "142202",
+        "name":  "BONA",
+        "id":  "c2c62b7f-6171-4f7f-b115-e93b51c1cae7",
+        "arrondissementId":  "90bdbccc-9c51-4e24-9619-fbb136b42f41"
+    },
+    {
+        "codeCommune":  "14220204",
+        "codeArrondissement":  "142202",
+        "name":  "KANDION MANGANA",
+        "id":  "eee93474-739a-43e7-8bdf-03a06d6cd25b",
+        "arrondissementId":  "90bdbccc-9c51-4e24-9619-fbb136b42f41"
+    },
+    {
+        "codeCommune":  "14220203",
+        "codeArrondissement":  "142202",
+        "name":  "INOR",
+        "id":  "446b2b06-3e02-444e-91ec-556afa855672",
+        "arrondissementId":  "90bdbccc-9c51-4e24-9619-fbb136b42f41"
+    },
+    {
+        "codeCommune":  "14220202",
+        "codeArrondissement":  "142202",
+        "name":  "DIACOUNDA",
+        "id":  "3ab0549e-0b99-4cb3-8e61-1d691a24cc90",
+        "arrondissementId":  "90bdbccc-9c51-4e24-9619-fbb136b42f41"
+    },
+    {
+        "codeCommune":  "14220301",
+        "codeArrondissement":  "142203",
+        "name":  "DIAROUME",
+        "id":  "49d0c7f7-fab5-40a7-95a5-8ebab75be2c7",
+        "arrondissementId":  "fdcb9c03-dbf4-4e02-a6d7-b7f0162209fb"
+    },
+    {
+        "codeCommune":  "14220303",
+        "codeArrondissement":  "142203",
+        "name":  "FAOUNE",
+        "id":  "6a1a4d1d-a455-4e9b-a72a-123df4326787",
+        "arrondissementId":  "fdcb9c03-dbf4-4e02-a6d7-b7f0162209fb"
+    },
+    {
+        "codeCommune":  "14220304",
+        "codeArrondissement":  "142203",
+        "name":  "MEDINA WANDIFA",
+        "id":  "a9f0731e-bb32-409f-a619-cea2ea509e90",
+        "arrondissementId":  "fdcb9c03-dbf4-4e02-a6d7-b7f0162209fb"
+    },
+    {
+        "codeCommune":  "14220302",
+        "codeArrondissement":  "142203",
+        "name":  "DIAMBATY",
+        "id":  "7619f568-6b12-4dd4-ba82-76ccdaa81ab5",
+        "arrondissementId":  "fdcb9c03-dbf4-4e02-a6d7-b7f0162209fb"
+    },
+    {
+        "codeCommune":  "14120104",
+        "codeArrondissement":  "141201",
+        "name":  "KOUSSY",
+        "id":  "2c3ea2e1-3aab-4001-ba5b-fcd72a3d7498",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120105",
+        "codeArrondissement":  "141201",
+        "name":  "OUDOUCAR",
+        "id":  "29efa2d2-bc2a-4c64-b8a1-a543fee7ed9b",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120103",
+        "codeArrondissement":  "141201",
+        "name":  "DIANNAH BA",
+        "id":  "d036aaf9-d11c-478b-a12f-7d07a40fb36f",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120102",
+        "codeArrondissement":  "141201",
+        "name":  "SAKAR",
+        "id":  "2736fbff-3c3e-4542-9095-1aa20a0b7fbb",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120101",
+        "codeArrondissement":  "141201",
+        "name":  "DIENDE",
+        "id":  "4f2fa1ef-4166-4717-a1bc-f4cfd6d3b29c",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120106",
+        "codeArrondissement":  "141201",
+        "name":  "SAME KANTA PEULH",
+        "id":  "4a312d98-adee-438e-a4f3-b006d1d56e9f",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120107",
+        "codeArrondissement":  "141201",
+        "name":  "DIANAH MALARY",
+        "id":  "8a872570-8085-4e80-b448-8c09d9c3a601",
+        "arrondissementId":  "ec3198e7-9ba3-4120-83a2-039edb96977c"
+    },
+    {
+        "codeCommune":  "14120203",
+        "codeArrondissement":  "141202",
+        "name":  "DJIBABOUYA",
+        "id":  "f8e01191-faa4-4bf6-865a-d531b3fbd2c7",
+        "arrondissementId":  "bba29ef4-80d6-415a-925f-90d46470139d"
+    },
+    {
+        "codeCommune":  "14120201",
+        "codeArrondissement":  "141202",
+        "name":  "BEMET BIDJINI",
+        "id":  "021db6ed-15f9-4e9c-ba07-841b44cded08",
+        "arrondissementId":  "bba29ef4-80d6-415a-925f-90d46470139d"
+    },
+    {
+        "codeCommune":  "14120202",
+        "codeArrondissement":  "141202",
+        "name":  "SANSAMBA",
+        "id":  "cdf7c7fd-72a3-4f22-8159-378e71d38010",
+        "arrondissementId":  "bba29ef4-80d6-415a-925f-90d46470139d"
+    },
+    {
+        "codeCommune":  "14120301",
+        "codeArrondissement":  "141203",
+        "name":  "BAMBALI",
+        "id":  "90b06d7a-b051-431f-9b5d-05b0734c71bd",
+        "arrondissementId":  "1a83bca4-ec31-4fbc-bc05-8c98e1308c87"
+    },
+    {
+        "codeCommune":  "14120302",
+        "codeArrondissement":  "141203",
+        "name":  "DJIREDJI",
+        "id":  "0ed5f0a6-2bb1-4884-a361-7c3f73bbdb1b",
+        "arrondissementId":  "1a83bca4-ec31-4fbc-bc05-8c98e1308c87"
+    },
+    {
+        "codeCommune":  "14320107",
+        "codeArrondissement":  "143201",
+        "name":  "SAMINE ESCALE",
+        "id":  "1887e612-4f48-44f0-8e6d-7f06f98565db",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320104",
+        "codeArrondissement":  "143201",
+        "name":  "SIMBANDI BALANTE",
+        "id":  "cd11e08d-b925-4049-972a-fd42248f002f",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320102",
+        "codeArrondissement":  "143201",
+        "name":  "KAOUR",
+        "id":  "38382cbb-5e5c-4462-8cd8-8ae668cefed9",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320101",
+        "codeArrondissement":  "143201",
+        "name":  "DJIBANAR",
+        "id":  "42d0f3d5-c8cd-4eaa-af4e-ca0bff8a4040",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320106",
+        "codeArrondissement":  "143201",
+        "name":  "DIATTACOUNDA",
+        "id":  "1b0155ed-4650-4469-8384-e65e063c0cb8",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320103",
+        "codeArrondissement":  "143201",
+        "name":  "MANGAROUNGOU SANTO",
+        "id":  "e5653b51-6e3b-43e0-aef7-adcd5323daa8",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320105",
+        "codeArrondissement":  "143201",
+        "name":  "YARANG BALANTE",
+        "id":  "554c30cc-f60e-4cc5-b620-5702ba813c37",
+        "arrondissementId":  "c90f8454-e944-49cf-a0bc-58c71434ce25"
+    },
+    {
+        "codeCommune":  "14320201",
+        "codeArrondissement":  "143202",
+        "name":  "KARANTABA",
+        "id":  "820f3b78-74e4-4943-a2d9-bc48da3a26d5",
+        "arrondissementId":  "75454523-4848-4190-ba34-6f96df074782"
+    },
+    {
+        "codeCommune":  "14320202",
+        "codeArrondissement":  "143202",
+        "name":  "KOLIBANTANG",
+        "id":  "1168b6b1-b0b2-4768-bb6c-53269ece7fff",
+        "arrondissementId":  "75454523-4848-4190-ba34-6f96df074782"
+    },
+    {
+        "codeCommune":  "14320303",
+        "codeArrondissement":  "143203",
+        "name":  "BAGHERE",
+        "id":  "cae28b00-8d8e-4456-bc56-b26d712e0e23",
+        "arrondissementId":  "8762d0b8-ab5d-4867-b19e-e00e4a69e521"
+    },
+    {
+        "codeCommune":  "14320302",
+        "codeArrondissement":  "143203",
+        "name":  "SIMBANDI BRASSOU",
+        "id":  "8bb9bd2d-5ca8-45cf-8443-09863d204087",
+        "arrondissementId":  "8762d0b8-ab5d-4867-b19e-e00e4a69e521"
+    },
+    {
+        "codeCommune":  "14320304",
+        "codeArrondissement":  "143203",
+        "name":  "DIOUBOUDOU",
+        "id":  "96ed1edd-8366-40b0-b7bb-c6c019093361",
+        "arrondissementId":  "8762d0b8-ab5d-4867-b19e-e00e4a69e521"
+    },
+    {
+        "codeCommune":  "14320301",
+        "codeArrondissement":  "143203",
+        "name":  "NIAGHA",
+        "id":  "b13c9134-74ed-4127-be7b-c96eb86922e9",
+        "arrondissementId":  "8762d0b8-ab5d-4867-b19e-e00e4a69e521"
+    },
+    {
+        "codeCommune":  "14320305",
+        "codeArrondissement":  "143203",
+        "name":  "TANAFF",
+        "id":  "5ebb6724-8ae3-41bb-acf4-efc8e1e421e0",
+        "arrondissementId":  "8762d0b8-ab5d-4867-b19e-e00e4a69e521"
+    }
+]

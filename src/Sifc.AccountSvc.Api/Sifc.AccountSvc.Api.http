@@ -1,0 +1,6 @@
+@Sifc.DemandeSvc.Api_HostAddress = http://localhost:5279/api
+
+GET {{Sifc.DemandeSvc.Api_HostAddress}}/V1/Demandes/
+Accept: application/json
+
+###

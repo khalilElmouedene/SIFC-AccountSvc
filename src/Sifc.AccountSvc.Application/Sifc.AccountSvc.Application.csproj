@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Features\DemandeCreationAccounts\GetDemandeCreationAccountAggregate\**" />
+    <Compile Remove="Features\DemandeCreationAccounts\UpdateDemandeCreationAccount\**" />
+    <EmbeddedResource Remove="Features\DemandeCreationAccounts\GetDemandeCreationAccountAggregate\**" />
+    <EmbeddedResource Remove="Features\DemandeCreationAccounts\UpdateDemandeCreationAccount\**" />
+    <None Remove="Features\DemandeCreationAccounts\GetDemandeCreationAccountAggregate\**" />
+    <None Remove="Features\DemandeCreationAccounts\UpdateDemandeCreationAccount\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.10.0" />
+    <PackageReference Include="MassTransit" Version="8.3.0" />
+    <PackageReference Include="Sifc.Application" Version="1.0.0-rc.2" />
+    <PackageReference Include="Sifc.Kafka" Version="1.0.0-rc.1" />
+    <PackageReference Include="Sifc.Messaging" Version="1.0.0-rc.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Sifc.AlfrescoSvc\Sifc.AlfrescoSvc.csproj" />
+    <ProjectReference Include="..\Sifc.AccountSvc.Domain\Sifc.AccountSvc.Domain.csproj" />
+    <ProjectReference Include="..\Sifc.KeyCloakSvc\Sifc.KeyCloakSvc.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\DocumentExigibles\" />
+    <Folder Include="IntegrationEvents\EventHandling\" />
+  </ItemGroup>
+
+</Project>

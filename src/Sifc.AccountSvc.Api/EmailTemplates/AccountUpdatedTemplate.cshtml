@@ -1,0 +1,101 @@
+﻿@model Sifc.KeyCloakSvc.Common.AccountUpdatedDto
+@{
+}
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>Compte Mis à Jour</title>
+    <!--[if !mso]><!-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!--<![endif]-->
+    <style type="text/css">
+        /* Compatibility resets */
+        #outlook a { padding:0; }
+        body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
+        table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt; }
+        img { border:0;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic; }
+        p { display:block;margin:13px 0; }
+
+        @@media only screen and (min-width:480px) {
+            .mj-column-per-100 { width:100% !important; max-width: 100%; }
+        }
+
+        @@media only screen and (max-width:480px) {
+            table.full-width-mobile { width: 100% !important; }
+            td.full-width-mobile { width: auto !important; }
+        }
+
+        * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    </style>
+</head>
+<body style="word-spacing:normal;background-color:#F3F3F3;">
+    <div style="background-color:#F3F3F3;padding:20px 0;">
+        <!--[if mso | IE]>
+        <table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:600px;">
+        <tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;">
+        <![endif]-->
+        <div style="background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;border-radius:3px;">
+            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;border:1px solid #EBEBEB;">
+                <tbody>
+                    <tr>
+                        <td style="direction:ltr;padding:40px;text-align:left;">
+                            <!-- Header -->
+                            <div style="border-bottom:1px solid #000000;padding-bottom:10px;text-align:center;margin-bottom:20px;">
+                                <h1 style="color:#933835;font-family:Arial,sans-serif;font-size:24px;font-weight:700;line-height:28px;margin:0;padding:0;">
+                                    Compte Mis à Jour
+                                </h1>
+                            </div>
+
+                            <!-- Content -->
+                            <div style="margin-bottom:20px;font-family:Arial,sans-serif;font-size:15px;line-height:24px;color:#141414;">
+                                <p style="margin:0 0 15px 0;">
+                                    Cher(e) <strong style="color:#933835;">@Model.FirstName</strong>,
+                                </p>
+                                <p style="margin:15px 0;">
+                                    Votre compte a été mis à jour avec succès. Voici les détails de votre compte :
+                                </p>
+                                <ul style="margin:15px 0;padding-left:20px;">
+                                    <li style="margin:10px 0;">
+                                        Nom d'utilisateur : <strong style="color:#933835;">@Model.Username</strong>
+                                    </li>
+                                    <li style="margin:10px 0;">
+                                        Email : <strong style="color:#933835;">@Model.Email</strong>
+                                    </li>
+                                    <li style="margin:10px 0;">
+                                        Date de mise à jour : <strong style="color:#933835;">@Model.UpdatedDate.ToString("dd/MM/yyyy HH:mm")</strong>
+                                    </li>
+                                </ul>
+                                <p style="margin:15px 0;">
+                                    Si vous n'avez pas demandé ces modifications, veuillez contacter immédiatement votre administrateur.
+                                </p>
+                            </div>
+
+                            <!-- Logo -->
+                            <div style="text-align:center;margin-top:30px;padding-top:30px;border-top:1px solid #EBEBEB;">
+                                <p style="margin:0;font-family:Arial,sans-serif;font-size:22px;color:#933835;font-weight:700;text-decoration:underline;">
+                                    SIFCOM
+                                </p>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <!--[if mso | IE]>
+        </td></tr></table>
+        <![endif]-->
+    </div>
+</body>
+</html>

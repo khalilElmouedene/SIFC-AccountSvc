@@ -1,0 +1,9 @@
+﻿global using AutoMapper;
+global using FluentValidation;
+global using MediatR;
+global using Sifc.Application;
+global using Sifc.Application.Exceptions;
+global using Sifc.Application.Interfaces;
+global using Sifc.Application.Models;
+global using Sifc.Messaging;
+global using MassTransit;

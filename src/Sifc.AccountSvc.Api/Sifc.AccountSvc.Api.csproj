@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+		<GenerateRuntimeConfigDevFile>true</GenerateRuntimeConfigDevFile>
+		<PreserveCompilationContext>true</PreserveCompilationContext>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sifc.AccountSvc.Application\Sifc.AccountSvc.Application.csproj" />
+    <ProjectReference Include="..\Sifc.AccountSvc.Domain\Sifc.AccountSvc.Domain.csproj" />
+    <ProjectReference Include="..\Sifc.AccountSvc.Infrastructure\Sifc.AccountSvc.Infrastructure.csproj" />
+  </ItemGroup>
+
+
+	<Target Name="CopyEmailTemplates" AfterTargets="Publish">
+		<ItemGroup>
+			<EmailTemplateFiles Include="EmailTemplates\**\*.*" />
+		</ItemGroup>
+		<Copy SourceFiles="@(EmailTemplateFiles)" DestinationFolder="$(PublishDir)EmailTemplates\%(RecursiveDir)" />
+	</Target>
+
+
+	<Target Name="CopyEmailTemplatesBuild" AfterTargets="Build">
+		<ItemGroup>
+			<EmailTemplateFiles Include="EmailTemplates\**\*.*" />
+		</ItemGroup>
+		<Copy SourceFiles="@(EmailTemplateFiles)" DestinationFolder="$(OutDir)EmailTemplates\%(RecursiveDir)" />
+	</Target>
+
+</Project>
